@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-30",
+ "made_at": "2026-12-01T10:13:25+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "US equity futures opened December modestly higher (S&P 500 futures +0.3%, Nasdaq 100 futures +0.1%) after a two-day tech rebound from near bear-market levels. Rising oil prices and a third straight session of Treasury weakness (10y yield +3bp) are limiting risk appetite. Brent rose to about $92 after a roughly 20% November drop, as renewed Middle East attacks threatened export recovery. Bitcoin traded near $60,880 at 08:59 UTC. No verified macro releases were found for 1-7 Dec; the Fed (9 Dec) and BoJ (18 Dec) decisions fall outside this window.",
+ "calendar": [
+  {
+   "when": "2026-12-02T00:00:00+00:00",
+   "event": "NVIDIA ex-dividend date ($0.25 cash dividend)",
+   "region": "US",
+   "importance": "low",
+   "symbols": [
+    "NVDAUSUSD"
+   ],
+   "source": "https://finance.yahoo.com/quote/NVDA/"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "MACRO"
+   ],
+   "headline": "Tech Stocks' Rebound Slows as Oil and Yields Rise: Markets Wrap",
+   "source": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates?srnd=phx-india",
+   "published_at": "2026-11-30T22:06:00+00:00",
+   "tone": 0.1,
+   "relevance": "high",
+   "note": "Updated 2026-12-01T08:36Z. S&P futures +0.3%, Nasdaq 100 futures +0.1% after a two-day recovery from near bear-market levels; 10y yields +3bp and higher oil are limiting risk appetite."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil Rises as Fresh Mideast Attacks Pose Risk for Export Recovery",
+   "source": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+   "published_at": "2026-11-30T23:01:00+00:00",
+   "tone": 0.3,
+   "relevance": "high",
+   "note": "Brent Feb about $92, WTI near $84 after the first monthly drop since June (about -20% in November); Middle East attacks add supply risk."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Bitcoin Trades at $60,880 in Dec. 1 Spot Market Update",
+   "source": "https://www.tokenpost.com/news/investing/65813",
+   "published_at": "2026-12-01T09:00:00+00:00",
+   "tone": 0.0,
+   "relevance": "low",
+   "note": "Price snapshot only; BTC is below $61,000 with no catalyst stated."
+  }
+ ],
+ "views": {
+  "USA500IDXUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Futures modestly higher, but rising yields and oil are limiting gains."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Two-day rebound from near bear-market levels is losing momentum."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.3,
+   "event_risk": "high",
+   "reason": "Renewed Middle East attacks threaten export recovery after a sharp November decline."
+  },
+  "BTCUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Consolidating near $60.9k; no dated catalyst found."
+  },
+  "NVDAUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Only a dated ex-dividend event (2 Dec); no dated news found in the 72h window."
+  }
+ }
+}

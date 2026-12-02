@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-01",
+ "made_at": "2026-12-02T08:20:15+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Global equities began December higher after the Nasdaq's weakest November since 2008, with AI/chip stocks leading a US rebound; Berkshire Hathaway announced Warren Buffett's death after the close on Dec 1. The dollar eased from 20-month highs while USDJPY sat near 160, a level traders watch for Japanese intervention. Markets widely expect 25bp hikes from the Fed (Dec 9), ECB, BoE and BoJ in December, and the US 10-year yield is reported above 5.05%, weighing on gold near $3,600. Oil is rebounding modestly on Middle East/Hormuz shipping threats after steep November losses; Bitcoin recovered to about $61k. The key scheduled event is the US November payrolls report on Dec 4.",
+ "calendar": [
+  {
+   "when": "2026-12-04T13:30:00+00:00",
+   "event": "US Employment Situation (November nonfarm payrolls)",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "USDJPY",
+    "XAUUSD",
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "source": "https://www.tokenpost.com/news/investing/63938"
+  },
+  {
+   "when": "2026-12-09T00:00:00+00:00",
+   "event": "FOMC rate decision (25bp hike widely expected)",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "USDJPY",
+    "XAUUSD",
+    "USA500IDXUSD"
+   ],
+   "source": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008",
+   "source": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/",
+   "published_at": "2026-12-01T16:55:00+00:00",
+   "tone": 0.2,
+   "relevance": "medium",
+   "note": "AI-led rebound; rising Treasury yields and rate uncertainty remain headwinds."
+  },
+  {
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "BTCUSD",
+    "XAUUSD",
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "World stocks kick off December with gains, dollar eases (Reuters)",
+   "source": "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases",
+   "published_at": "2026-12-01T00:00:00+00:00",
+   "tone": 0.1,
+   "relevance": "high",
+   "note": "Date only; time not stated. USDJPY 159.78 near 160 intervention line; EURUSD 1.0918; GBPUSD 1.307; Nasdaq weakest November since 2008 amid AI-trade worries, including the Nvidia CEO ouster and reinstatement."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Stock Market Today, December 1, 2026: Warren Buffett Has Died, Berkshire Says",
+   "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+   "published_at": "2026-12-01T23:01:00+00:00",
+   "tone": 0.0,
+   "relevance": "medium",
+   "note": "Time is Berkshire's 6:01 p.m. ET announcement. Tech and chip stocks closed higher; Buffett's death may affect sentiment."
+  },
+  {
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+   ],
+   "headline": "Global central banks set for hawkish year-end rate decisions amid persistent inflation",
+   "source": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939",
+   "published_at": "2026-12-01T00:00:00+00:00",
+   "tone": 0.0,
+   "relevance": "high",
+   "note": "Date only; time not stated. Fed, ECB, BoE and BoJ widely expected to hike 25bp; about 95% ECB and 87% BoJ (Dec 18) odds; Australia expected to pause."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses",
+   "source": "https://energynow.com/2026/12/oil-prices-rebound-on-middle-east-shipping-threats-after-wti-and-brent-suffer-steep-november-losses/",
+   "published_at": "2026-12-01T00:00:00+00:00",
+   "tone": 0.2,
+   "relevance": "high",
+   "note": "Date only; month from the URL, day inferred as Dec 1 from the content. WTI about $83.06, Brent about $91.07; Hormuz threats support prices after November drops of about 21% and 19%; rising global production noted."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Current price of oil as of December 1, 2026",
+   "source": "https://fortune.com/article/price-of-oil-12-01-2026/",
+   "published_at": "2026-12-01T12:15:00+00:00",
+   "tone": 0.0,
+   "relevance": "low",
+   "note": "Time is the 7:15 a.m. ET price snapshot. Brent quoted at $94.89, which differs from other sources (likely a different contract)."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Current price of Bitcoin for December 1, 2026",
+   "source": "https://fortune.com/article/price-of-bitcoin-12-01-2026/",
+   "published_at": "2026-12-01T12:15:00+00:00",
+   "tone": 0.1,
+   "relevance": "medium",
+   "note": "Time is the 7:15 a.m. ET price snapshot. BTC $61,216, up about $1,864 day on day but about $25k below a year ago."
+  },
+  {
+   "symbols": [
+    "BTCUSD",
+    "ETHUSD"
+   ],
+   "headline": "Bitcoin Price Prediction December 2026: BTC Fell in Four of the Last Five Decembers, So What Now?",
+   "source": "https://cryptonews.net/news/bitcoin/33824900/",
+   "published_at": "2026-12-01T00:00:00+00:00",
+   "tone": -0.1,
+   "relevance": "low",
+   "note": "Date assumed from the result marked 0 days old; time not stated. BTC stays below its 20-day EMA near $63,555."
+  },
+  {
+   "symbols": [
+    "XAUUSD"
+   ],
+   "headline": "Gold Price Analysis Today - December 2, 2026 (10-Year Yield Breaks Above 5.05%)",
+   "source": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-3600-ism-yields-ubs-cut",
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "Date only; time not stated. Gold near $3,597 is testing $3,583\u20133,600 support under a stronger dollar and higher yields despite Hormuz tensions."
+  },
+  {
+   "symbols": [
+    "XAUUSD"
+   ],
+   "headline": "India Gold price today: Gold falls, according to FXStreet data",
+   "source": "https://www.fxstreet.com/news/india-gold-price-today-gold-falls-according-to-fxstreet-data-202612020435",
+   "published_at": "2026-12-02T04:35:00+00:00",
+   "tone": -0.1,
+   "relevance": "low",
+   "note": "Time encoded in the URL. Gold is softer amid a firm US dollar; the ADP report is in focus."
+  }
+ ],
+ "views": {
+  "USA500IDXUSD": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "Rebound after weak November; payrolls Dec 4 and expected Fed hike Dec 9."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "AI-led rebound after the worst November since 2008; yields above 5%."
+  },
+  "NVDAUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Chip stocks led gains; leadership turmoil fresh in memory."
+  },
+  "EURUSD": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Dollar eased from 20-month highs; Fed and ECB both seen hiking."
+  },
+  "GBPUSD": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "BoE also expected to hike; payrolls ahead."
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Near 160 intervention zone; BoJ hike about 87% priced."
+  },
+  "XAUUSD": {
+   "tone": -0.2,
+   "event_risk": "high",
+   "reason": "Pressured by strong dollar and 10-year yield above 5.05%."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Hormuz shipping threats support prices after a steep November selloff."
+  },
+  "BTCUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Bounce to about $61k but below key moving average."
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Synchronized hawkish central bank month; payrolls Dec 4."
+  }
+ }
+}

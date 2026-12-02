@@ -1,6 +1,11 @@
 symbol,name,tone,event_risk,reason
-USA500IDXUSD,S&P 500 index,0.1,normal,"Futures modestly higher, but rising yields and oil are limiting gains."
-USATECHIDXUSD,Nasdaq 100 index,0.1,normal,Two-day rebound from near bear-market levels is losing momentum.
-LIGHTCMDUSD,WTI crude oil,0.3,high,Renewed Middle East attacks threaten export recovery after a sharp November decline.
-BTCUSD,Bitcoin,0.0,normal,Consolidating near $60.9k; no dated catalyst found.
-NVDAUSUSD,NVIDIA,0.0,normal,Only a dated ex-dividend event (2 Dec); no dated news found in the 72h window.
+USA500IDXUSD,S&P 500 index,0.1,high,Rebound after weak November; payrolls Dec 4 and expected Fed hike Dec 9.
+USATECHIDXUSD,Nasdaq 100 index,0.1,high,AI-led rebound after the worst November since 2008; yields above 5%.
+NVDAUSUSD,NVIDIA,0.1,normal,Chip stocks led gains; leadership turmoil fresh in memory.
+EURUSD,Euro / US dollar,0.0,high,Dollar eased from 20-month highs; Fed and ECB both seen hiking.
+GBPUSD,British pound / US dollar,0.0,high,BoE also expected to hike; payrolls ahead.
+USDJPY,US dollar / Japanese yen,0.0,high,Near 160 intervention zone; BoJ hike about 87% priced.
+XAUUSD,Gold,-0.2,high,Pressured by strong dollar and 10-year yield above 5.05%.
+LIGHTCMDUSD,WTI crude oil,0.1,normal,Hormuz shipping threats support prices after a steep November selloff.
+BTCUSD,Bitcoin,0.0,normal,Bounce to about $61k but below key moving average.
+MACRO,MACRO,0.0,high,Synchronized hawkish central bank month; payrolls Dec 4.

@@ -1,2 +1,3 @@
 when,event,region,importance,symbols,source
-2026-12-02T00:00:00+00:00,NVIDIA ex-dividend date ($0.25 cash dividend),US,low,NVDAUSUSD,https://finance.yahoo.com/quote/NVDA/
+2026-12-04T13:30:00+00:00,US Employment Situation (November nonfarm payrolls),US,high,"MACRO, EURUSD, USDJPY, XAUUSD, USA500IDXUSD, USATECHIDXUSD",https://www.tokenpost.com/news/investing/63938
+2026-12-09T00:00:00+00:00,FOMC rate decision (25bp hike widely expected),US,high,"MACRO, EURUSD, USDJPY, XAUUSD, USA500IDXUSD",https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939

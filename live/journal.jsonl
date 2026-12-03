@@ -66,3 +66,6 @@
 {"account": "F", "ts": "2026-11-30T16:00:00+00:00", "symbol": "USA500IDXUSD", "side": "BUY", "qty": 0.1, "price": 7330.188}
 {"account": "F", "ts": "2026-11-30T17:00:00+00:00", "symbol": "USA500IDXUSD", "side": "SELL", "qty": 0.1, "price": 7334.068}
 {"account": "F", "ts": "2026-11-30T21:00:00+00:00", "symbol": "JPNIDXJPY", "side": "SELL", "qty": 0.5, "price": 59927.366}
+{"account": "B", "ts": "2026-12-02T00:00:00+00:00", "symbol": "AUDUSD", "side": "SELL", "qty": 2000.0, "price": 0.66224}
+{"account": "B", "ts": "2026-12-02T00:00:00+00:00", "symbol": "GBPUSD", "side": "SELL", "qty": 2000.0, "price": 1.30137}
+{"account": "D", "ts": "2026-12-02T00:00:00+00:00", "symbol": "USDJPY", "side": "BUY", "qty": 1000.0, "price": 160.729}

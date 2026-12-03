@@ -1,14 +1,14 @@
 {
  "news": {
-  "started_at": "2026-12-02T08:13:32+00:00",
-  "finished_at": "2026-12-02T08:20:15+00:00",
+  "started_at": "2026-12-03T10:36:41+00:00",
+  "finished_at": "2026-12-03T10:39:29+00:00",
   "status": "done",
-  "detail": "10 dated items kept of 10 ($0.37)"
+  "detail": "5 dated items kept of 5 ($0.35)"
  },
  "analyst": {
-  "started_at": "2026-12-02T08:20:25+00:00",
-  "finished_at": "2026-12-02T08:27:43+00:00",
+  "started_at": "2026-12-03T10:39:39+00:00",
+  "finished_at": "2026-12-03T10:45:46+00:00",
   "status": "done",
-  "detail": "11 forecasts for 2026-12-02T07 ($0.03)"
+  "detail": "15 forecasts for 2026-12-03T09 ($0.03)"
  }
 }

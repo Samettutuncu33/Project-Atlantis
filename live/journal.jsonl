@@ -69,3 +69,4 @@
 {"account": "B", "ts": "2026-12-02T00:00:00+00:00", "symbol": "AUDUSD", "side": "SELL", "qty": 2000.0, "price": 0.66224}
 {"account": "B", "ts": "2026-12-02T00:00:00+00:00", "symbol": "GBPUSD", "side": "SELL", "qty": 2000.0, "price": 1.30137}
 {"account": "D", "ts": "2026-12-02T00:00:00+00:00", "symbol": "USDJPY", "side": "BUY", "qty": 1000.0, "price": 160.729}
+{"account": "F", "ts": "2026-12-04T03:00:00+00:00", "symbol": "JPNIDXJPY", "side": "BUY", "qty": 0.3, "price": 60847.583}

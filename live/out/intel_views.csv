@@ -1,7 +1,9 @@
 symbol,name,tone,event_risk,reason
-USA500IDXUSD,S&P 500 index,0.1,high,Closed above its 200-day moving average; Fed decision Dec 9 with a hike expected.
-USATECHIDXUSD,Nasdaq 100 index,0.0,high,Chip rally on Dec 1 was followed by early weakness on Dec 2.
-NVDAUSUSD,NVIDIA,0.0,high,"Rallied on new open-weight models, then fell after Huang's congressional testimony."
-BTCUSD,Bitcoin,-0.2,normal,Near $60k after a roughly 22% drop in November.
-LIGHTCMDUSD,WTI crude oil,0.1,high,Middle East tensions support prices; sources disagree on the price level.
-MACRO,MACRO,0.0,high,"Hawkish central bank meetings coming: RBA Dec 8, BoC and Fed Dec 9."
+BTCUSD,Bitcoin,-0.5,high,Two-year low after the NSA post-quantum encryption advisory
+ETHUSD,Ethereum,-0.3,high,Crypto-wide selloff; no ETH-specific item found
+NVDAUSUSD,NVIDIA,-0.2,high,Senate testimony; 37% below October peak
+MSFTUSUSD,Microsoft,-0.2,normal,-2% on NSA-related tech selling
+USATECHIDXUSD,Nasdaq 100 index,-0.2,high,AI-monetization worries; Fed and CPI next week
+USA500IDXUSD,S&P 500 index,-0.1,high,Mixed sessions; Fed Dec 9 and CPI Dec 10
+LIGHTCMDUSD,WTI crude oil,-0.2,normal,WTI and Brent declining
+MACRO,MACRO,0.0,high,"Fed, BoC, RBA, SNB, US CPI within 5 trading days"

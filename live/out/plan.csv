@@ -35,26 +35,8 @@ E,USDCAD,0.5427,P(up 5d) 54%,0.0,none,,edge $0.48 <= cost $2.22
 E,USDCHF,0.5426,P(up 5d) 54%,0.0,none,,edge $0.65 <= cost $2.24
 E,USDJPY,0.5421,P(up 5d) 54%,0.0,none,,edge $0.51 <= cost $2.17
 E,XAUUSD,0.542,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-F,AAPLUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,AMZNUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,AUDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.07
 F,BTCUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,DEUIDXEUR,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.17
-F,EURUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.03
-F,GBPUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.07
-F,GBRIDXGBP,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,GOOGLUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,JPNIDXJPY,0.5073,P(up 5d) 51%,0.3,none,,edge $0.01 > cost $0.01
-F,LIGHTCMDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $0.15
-F,MSFTUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,NVDAUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,USA500IDXUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,USATECHIDXUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,USDCAD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,USDCHF,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.09
-F,USDJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.04
-F,XAUUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.13
 G,AUDUSD,0.4942,P(up 5d) 49%,0.0,none,,Kelly size below half the minimum ticket
 G,BTCUSD,0.4599,P(up 5d) 46%,0.0,none,,Kelly size below half the minimum ticket
 G,DEUIDXEUR,0.5,P(up 5d) 50%,0.0,none,,no edge

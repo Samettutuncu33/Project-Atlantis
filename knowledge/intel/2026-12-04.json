@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-04",
+ "made_at": "2026-12-05T04:55:38+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Search coverage was incomplete: only 1 of 6 searches ran before the tool limit was hit, so this report covers only US equities and the Fed outlook. US stocks fell on Dec 4 after weaker-than-expected payrolls and renewed worries about AI profitability. The Nasdaq 100 fell 2.6% and the S&P 500 1.5%, led by chip stocks. The 10-year Treasury yield eased to about 5% as traders cut bets on more Fed hikes, though a hike is still expected at next week's FOMC. A source without a timestamp reports that NVIDIA delayed its 10-Q after the close, citing material weaknesses in its controls. No verified data was collected for FX, crypto, oil, gold, European indices or the economic calendar.",
+ "calendar": [],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "MACRO"
+   ],
+   "headline": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+   "published_at": "2026-12-04T21:58:00+00:00",
+   "tone": -0.5,
+   "relevance": "high",
+   "note": "Nasdaq 100 -2.6%, S&P 500 -1.5%; weak payrolls pushed the 10-year yield to about 5% and cut bets on further hikes, though a Fed hike is still expected next week."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+   "source": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/",
+   "published_at": "2026-12-04T17:20:00+00:00",
+   "tone": -0.5,
+   "relevance": "high",
+   "note": "Semiconductor-led sell-off on worries about AI profitability and a weak jobs report."
+  }
+ ],
+ "views": {
+  "NVDAUSUSD": {
+   "tone": -0.5,
+   "event_risk": "high",
+   "reason": "Led the AI sell-off; reported 10-Q delay citing control weaknesses (date-only source, not in items)."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.4,
+   "event_risk": "high",
+   "reason": "Fell 2.6% on AI worries and weak payrolls; Fed decision expected next week."
+  },
+  "USA500IDXUSD": {
+   "tone": -0.3,
+   "event_risk": "high",
+   "reason": "Fell 1.5%; Fed hike still expected next week."
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Weak payrolls vs. expected Fed hike next week; exact FOMC date not verified."
+  }
+ }
+}

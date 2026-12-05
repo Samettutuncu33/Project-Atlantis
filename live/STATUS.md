@@ -1,14 +1,14 @@
 # Atlantis status (SIMULATION ONLY)
 
-Last run: 2026-12-04T23:33:01+00:00 · last bar: 2026-12-03 · mode: **RUNNING** · Claude API spend this month: **$1.74**
+Last run: 2026-12-05T04:56:32+00:00 · last bar: 2026-12-04 · mode: **RUNNING** · Claude API spend this month: **$2.06**
 
 | Account | Strategy | Equity $ | Return % | Fills | Open positions | Max drawdown % |
 |---|---|---|---|---|---|---|
 | A | Trend 12m · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
-| B | Trend 12m · min ticket | 181.61 | -9.19 | 6 | 4 | -21.5 |
+| B | Trend 12m · min ticket | 181.53 | -9.24 | 6 | 4 | -21.5 |
 | C | Breakout 55/20 · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
-| D | Breakout 55/20 · min ticket | 280.11 | +40.06 | 6 | 4 | -5.4 |
-| E | Atlantis Adaptive · multi-asset, self-learning | 199.94 | -0.03 | 2 | 2 | -8.9 |
+| D | Breakout 55/20 · min ticket | 280.02 | +40.01 | 6 | 4 | -5.4 |
+| E | Atlantis Adaptive · multi-asset, self-learning | 195.23 | -2.39 | 2 | 2 | -8.9 |
 | F | Atlantis Intraday · hourly, news + daily/weekly context | 204.26 | +2.13 | 54 | 1 | -7.8 |
 | G | Atlantis AI team · research agents decide, Atlantis approves | 193.62 | -3.19 | 4 | 0 | -4.6 |
 
@@ -24,8 +24,8 @@ Last run: 2026-12-04T23:33:01+00:00 · last bar: 2026-12-03 · mode: **RUNNING**
 | D | Australian dollar / US dollar | -1000.0 | 725.61 | 33.56 |
 | D | British pound / US dollar | -1000.0 | 1337.85 | 19.45 |
 | D | US dollar / Japanese yen | 1000.0 | 999.67 | -0.29 |
-| E | Nikkei 225 index (Japan) | 0.3 | 115.44 | 2.25 |
-| E | WTI crude oil | 1.0 | 84.38 | -2.09 |
+| E | Nikkei 225 index (Japan) | 0.3 | 112.08 | -1.11 |
+| E | WTI crude oil | 1.0 | 83.03 | -3.44 |
 | F | Nikkei 225 index (Japan) | 0.3 | 112.09 | -1.48 |
 
 ## Last fills

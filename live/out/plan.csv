@@ -11,30 +11,30 @@ C,EURUSD,-1.0,SHORT,0.0,none,,after the 2026-12-06 daily bar closes
 C,GBPUSD,-1.0,SHORT,0.0,none,,after the 2026-12-06 daily bar closes
 C,USDJPY,1.0,LONG,0.0,none,,after the 2026-12-06 daily bar closes
 C,AUDUSD,-1.0,SHORT,0.0,none,,after the 2026-12-06 daily bar closes
-D,EURUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.13509 (stop),2026-12-04 00:00 UTC open,after the 2026-12-06 daily bar closes
-D,GBPUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.33267 (stop),2026-12-04 00:00 UTC open,after the 2026-12-06 daily bar closes
-D,USDJPY,1.0,LONG,1000.0,SELL 1000 STOP @ 158.99495 (stop),2026-12-04 00:00 UTC open,after the 2026-12-06 daily bar closes
-D,AUDUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 0.70245 (stop),2026-12-04 00:00 UTC open,after the 2026-12-06 daily bar closes
-E,AAPLUSUSD,0.5454,P(up 5d) 55%,0.0,none,,edge $0.67 <= cost $2.26
-E,AMZNUSUSD,0.5442,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-E,AUDUSD,0.542,P(up 5d) 54%,0.0,none,,edge $0.45 <= cost $2.18
-E,BTCUSD,0.5432,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-E,DEUIDXEUR,0.5457,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
-E,ETHUSD,0.5421,P(up 5d) 54%,0.0,none,,edge $0.42 <= cost $2.59
-E,EURUSD,0.5422,P(up 5d) 54%,0.0,none,,edge $0.58 <= cost $2.20
-E,GBPUSD,0.5418,P(up 5d) 54%,0.0,none,,edge $0.72 <= cost $2.28
-E,GBRIDXGBP,0.5479,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
-E,GOOGLUSUSD,0.5412,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-E,JPNIDXJPY,0.5463,P(up 5d) 55%,0.3,none,,edge $0.47 > cost $0.08
-E,LIGHTCMDUSD,0.5418,P(up 5d) 54%,1.0,none,,edge $0.31 > cost $0.05
-E,MSFTUSUSD,0.5408,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-E,NVDAUSUSD,0.5422,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-E,USA500IDXUSD,0.546,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
-E,USATECHIDXUSD,0.5454,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
-E,USDCAD,0.5427,P(up 5d) 54%,0.0,none,,edge $0.48 <= cost $2.22
-E,USDCHF,0.5426,P(up 5d) 54%,0.0,none,,edge $0.65 <= cost $2.24
-E,USDJPY,0.5421,P(up 5d) 54%,0.0,none,,edge $0.51 <= cost $2.17
-E,XAUUSD,0.542,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+D,EURUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.13509 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
+D,GBPUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.33267 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
+D,USDJPY,1.0,LONG,1000.0,SELL 1000 STOP @ 158.99495 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
+D,AUDUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 0.70245 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
+E,AAPLUSUSD,0.5457,P(up 5d) 55%,0.0,none,,edge $0.65 <= cost $2.44
+E,AMZNUSUSD,0.5438,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+E,AUDUSD,0.5434,P(up 5d) 54%,0.0,none,,edge $0.47 <= cost $2.38
+E,BTCUSD,0.5442,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+E,DEUIDXEUR,0.5453,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
+E,ETHUSD,0.5442,P(up 5d) 54%,0.0,none,,edge $0.51 <= cost $2.54
+E,EURUSD,0.5433,P(up 5d) 54%,0.0,none,,edge $0.56 <= cost $2.37
+E,GBPUSD,0.5429,P(up 5d) 54%,0.0,none,,edge $0.70 <= cost $2.76
+E,GBRIDXGBP,0.5474,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
+E,GOOGLUSUSD,0.5409,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+E,JPNIDXJPY,0.545,P(up 5d) 55%,0.3,none,,edge $0.46 > cost $0.08
+E,LIGHTCMDUSD,0.5413,P(up 5d) 54%,1.0,none,,edge $0.31 > cost $0.09
+E,MSFTUSUSD,0.5423,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+E,NVDAUSUSD,0.5419,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+E,USA500IDXUSD,0.5459,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
+E,USATECHIDXUSD,0.545,P(up 5d) 55%,0.0,none,,Kelly size below half the minimum ticket
+E,USDCAD,0.5428,P(up 5d) 54%,0.0,none,,edge $0.46 <= cost $2.66
+E,USDCHF,0.5414,P(up 5d) 54%,0.0,none,,edge $0.62 <= cost $3.30
+E,USDJPY,0.5422,P(up 5d) 54%,0.0,none,,edge $0.48 <= cost $2.81
+E,XAUUSD,0.5419,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
 F,BTCUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
 F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.13
 G,AUDUSD,0.4942,P(up 5d) 49%,0.0,none,,Kelly size below half the minimum ticket

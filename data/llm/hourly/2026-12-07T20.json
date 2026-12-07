@@ -1,0 +1,16 @@
+{
+ "made_at": "2026-12-07T21:59:09+00:00",
+ "analyst": "claude-api:claude-opus-5-5",
+ "probs": {
+  "BTCUSD": 0.52,
+  "ETHUSD": 0.52,
+  "NVDAUSUSD": 0.48,
+  "LIGHTCMDUSD": 0.52,
+  "EURUSD": 0.49,
+  "USDCHF": 0.49,
+  "USA500IDXUSD": 0.5,
+  "USATECHIDXUSD": 0.5,
+  "MSFTUSUSD": 0.51,
+  "AUDUSD": 0.5
+ }
+}

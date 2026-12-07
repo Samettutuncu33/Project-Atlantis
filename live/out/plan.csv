@@ -7,14 +7,14 @@ B,EURUSD,-1.0,SHORT,-1000.0,none,,after the 2027-01-01 daily bar closes
 B,GBPUSD,-1.0,SHORT,-1000.0,none,,after the 2027-01-01 daily bar closes
 B,USDJPY,1.0,LONG,1000.0,none,,after the 2027-01-01 daily bar closes
 B,AUDUSD,-1.0,SHORT,-1000.0,none,,after the 2027-01-01 daily bar closes
-C,EURUSD,-1.0,SHORT,0.0,none,,after the 2026-12-06 daily bar closes
-C,GBPUSD,-1.0,SHORT,0.0,none,,after the 2026-12-06 daily bar closes
-C,USDJPY,1.0,LONG,0.0,none,,after the 2026-12-06 daily bar closes
-C,AUDUSD,-1.0,SHORT,0.0,none,,after the 2026-12-06 daily bar closes
-D,EURUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.13509 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
-D,GBPUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.33267 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
-D,USDJPY,1.0,LONG,1000.0,SELL 1000 STOP @ 158.99495 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
-D,AUDUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 0.70245 (stop),2026-12-05 00:00 UTC open,after the 2026-12-06 daily bar closes
+C,EURUSD,-1.0,SHORT,0.0,none,,after the 2026-12-07 daily bar closes
+C,GBPUSD,-1.0,SHORT,0.0,none,,after the 2026-12-07 daily bar closes
+C,USDJPY,1.0,LONG,0.0,none,,after the 2026-12-07 daily bar closes
+C,AUDUSD,-1.0,SHORT,0.0,none,,after the 2026-12-07 daily bar closes
+D,EURUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.13509 (stop),2026-12-05 00:00 UTC open,after the 2026-12-07 daily bar closes
+D,GBPUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 1.33267 (stop),2026-12-05 00:00 UTC open,after the 2026-12-07 daily bar closes
+D,USDJPY,1.0,LONG,1000.0,SELL 1000 STOP @ 158.99495 (stop),2026-12-05 00:00 UTC open,after the 2026-12-07 daily bar closes
+D,AUDUSD,-1.0,SHORT,-1000.0,BUY 1000 STOP @ 0.70245 (stop),2026-12-05 00:00 UTC open,after the 2026-12-07 daily bar closes
 E,AAPLUSUSD,0.5457,P(up 5d) 55%,0.0,none,,edge $0.65 <= cost $2.44
 E,AMZNUSUSD,0.5438,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
 E,AUDUSD,0.5434,P(up 5d) 54%,0.0,none,,edge $0.47 <= cost $2.38
@@ -35,8 +35,21 @@ E,USDCAD,0.5428,P(up 5d) 54%,0.0,none,,edge $0.46 <= cost $2.66
 E,USDCHF,0.5414,P(up 5d) 54%,0.0,none,,edge $0.62 <= cost $3.30
 E,USDJPY,0.5422,P(up 5d) 54%,0.0,none,,edge $0.48 <= cost $2.81
 E,XAUUSD,0.5419,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
+F,AUDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.08
 F,BTCUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.13
+F,DEUIDXEUR,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.08
+F,EURUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.04
+F,GBPUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.06
+F,GBRIDXGBP,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,JPNIDXJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $0.03
+F,LIGHTCMDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $0.10
+F,USA500IDXUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,USATECHIDXUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,USDCAD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,USDCHF,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.11
+F,USDJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.04
+F,XAUUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
 G,AUDUSD,0.4942,P(up 5d) 49%,0.0,none,,Kelly size below half the minimum ticket
 G,BTCUSD,0.4599,P(up 5d) 46%,0.0,none,,Kelly size below half the minimum ticket
 G,DEUIDXEUR,0.5,P(up 5d) 50%,0.0,none,,no edge

@@ -1,86 +1,86 @@
 run_utc,check,status,detail
-2026-12-08T07:44:18+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,hourly_vs_daily_aggregation,OK,"EURUSD Dec-2025, 27 days, max |diff| = 0.000000"
-2026-12-08T07:44:18+00:00,reconciliation:A,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,reconciliation:B,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,reconciliation:C,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,reconciliation:D,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDCHF,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDCAD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:BTCUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:ETHUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AAPLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:MSFTUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data:spread_outlier,WARN,NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-08T07:44:18+00:00,data:return_outlier,WARN,NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-08T07:44:18+00:00,data_freshness:NVDAUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AMZNUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GOOGLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USA500IDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USATECHIDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:DEUIDXEUR,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBRIDXGBP,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:JPNIDXJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:LIGHTCMDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:XAUUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,adaptive_history:E,OK,learned on real outcomes from 2017-01-18 (daily bars) (48795 scored predictions before/through today)
-2026-12-08T07:44:18+00:00,reconciliation:E,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,prediction_ledger_append_only:E,OK,97650 earlier prediction records reproduced; 40 new
-2026-12-08T07:44:18+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDCHF,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDCAD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:BTCUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:ETHUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AAPLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:MSFTUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data:spread_outlier,WARN,NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-08T07:44:18+00:00,data:return_outlier,WARN,NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-08T07:44:18+00:00,data_freshness:NVDAUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AMZNUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GOOGLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USA500IDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USATECHIDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:DEUIDXEUR,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBRIDXGBP,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:JPNIDXJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:LIGHTCMDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:XAUUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,adaptive_history:F,OK,learned on real outcomes from 2026-02-02 (hourly bars) (83325 scored predictions before/through today)
-2026-12-08T07:44:18+00:00,reconciliation:F,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,prediction_ledger_append_only:F,OK,15355 earlier prediction records reproduced; 286 new
-2026-12-08T07:44:18+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDCHF,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USDCAD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:BTCUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:ETHUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AAPLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:MSFTUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data:spread_outlier,WARN,NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-08T07:44:18+00:00,data:return_outlier,WARN,NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-08T07:44:18+00:00,data_freshness:NVDAUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:AMZNUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GOOGLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USA500IDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:USATECHIDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:DEUIDXEUR,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:GBRIDXGBP,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:JPNIDXJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:LIGHTCMDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,data_freshness:XAUUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
-2026-12-08T07:44:18+00:00,adaptive_history:G,OK,learned on real outcomes from 2026-11-16 (hourly bars) (1319 scored predictions before/through today)
-2026-12-08T07:44:18+00:00,reconciliation:G,OK,engine ledger == independent FIFO recomputation
-2026-12-08T07:44:18+00:00,prediction_ledger_append_only:G,OK,3119 earlier prediction records reproduced; 0 new
-2026-12-08T07:44:18+00:00,journal_append_only,OK,73 earlier fills reproduced; 0 new
+2026-12-08T20:04:52+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,hourly_vs_daily_aggregation,OK,"EURUSD Dec-2025, 27 days, max |diff| = 0.000000"
+2026-12-08T20:04:52+00:00,reconciliation:A,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,reconciliation:B,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,reconciliation:C,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,reconciliation:D,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDCHF,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDCAD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:BTCUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:ETHUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AAPLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:MSFTUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data:spread_outlier,WARN,NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-08T20:04:52+00:00,data:return_outlier,WARN,NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-08T20:04:52+00:00,data_freshness:NVDAUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AMZNUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GOOGLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USA500IDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USATECHIDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:DEUIDXEUR,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBRIDXGBP,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:JPNIDXJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:LIGHTCMDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:XAUUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,adaptive_history:E,OK,learned on real outcomes from 2017-01-18 (daily bars) (48795 scored predictions before/through today)
+2026-12-08T20:04:52+00:00,reconciliation:E,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,prediction_ledger_append_only:E,OK,97690 earlier prediction records reproduced; 0 new
+2026-12-08T20:04:52+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDCHF,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDCAD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:BTCUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:ETHUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AAPLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:MSFTUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data:spread_outlier,WARN,NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-08T20:04:52+00:00,data:return_outlier,WARN,NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-08T20:04:52+00:00,data_freshness:NVDAUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AMZNUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GOOGLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USA500IDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USATECHIDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:DEUIDXEUR,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBRIDXGBP,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:JPNIDXJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:LIGHTCMDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:XAUUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,adaptive_history:F,OK,learned on real outcomes from 2026-02-02 (hourly bars) (83550 scored predictions before/through today)
+2026-12-08T20:04:52+00:00,reconciliation:F,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,prediction_ledger_append_only:F,OK,15641 earlier prediction records reproduced; 450 new
+2026-12-08T20:04:52+00:00,data_freshness:EURUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBPUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AUDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDCHF,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USDCAD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:BTCUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:ETHUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AAPLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:MSFTUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data:spread_outlier,WARN,NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-08T20:04:52+00:00,data:return_outlier,WARN,NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-08T20:04:52+00:00,data_freshness:NVDAUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:AMZNUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GOOGLUSUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USA500IDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:USATECHIDXUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:DEUIDXEUR,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:GBRIDXGBP,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:JPNIDXJPY,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:LIGHTCMDUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,data_freshness:XAUUSD,OK,last completed bar 2026-12-07 (0d before 2026-12-07)
+2026-12-08T20:04:52+00:00,adaptive_history:G,OK,learned on real outcomes from 2026-11-16 (hourly bars) (1319 scored predictions before/through today)
+2026-12-08T20:04:52+00:00,reconciliation:G,OK,engine ledger == independent FIFO recomputation
+2026-12-08T20:04:52+00:00,prediction_ledger_append_only:G,OK,3119 earlier prediction records reproduced; 0 new
+2026-12-08T20:04:52+00:00,journal_append_only,OK,73 earlier fills reproduced; 0 new

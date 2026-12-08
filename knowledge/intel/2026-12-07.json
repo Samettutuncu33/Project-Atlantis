@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-07",
+ "made_at": "2026-12-08T07:40:25+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Coverage is limited: only one source could be retrieved because of a tool failure and search limit. On December 7, 2026, US stocks fell as large-cap tech sold off: S&P 500 -1.21%, Nasdaq Composite -1.74%, Dow -0.73%. Nvidia fell over 5% and Tesla plunged over 10% after SpaceX merger talks fell through. US Treasury yields and the dollar declined, with the 10-year at 5.01%, while the euro and Bitcoin rebounded ahead of the FOMC decision expected about December 9. No verified data was collected for other central banks, oil, gold, the other mega-caps, or non-US indices.",
+ "calendar": [
+  {
+   "when": "2026-12-09T00:00:00+00:00",
+   "event": "FOMC rate decision (date inferred from 'two days later' relative to Dec 7; time not verified)",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "EURUSD",
+    "USDJPY",
+    "GBPUSD",
+    "XAUUSD",
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "BTCUSD",
+    "MACRO"
+   ],
+   "source": "https://note.com/nk_advisory/n/ne75096d36fd7?hl=en"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Nasdaq falls back on Nvidia and Tesla weakness; S&P 500 -1.21%, Nasdaq Composite -1.74%; Nvidia down over 5%",
+   "source": "https://note.com/nk_advisory/n/ne75096d36fd7?hl=en",
+   "published_at": "2026-12-07T23:59:00+00:00",
+   "tone": -0.4,
+   "relevance": "high",
+   "note": "Large-cap tech selloff into the FOMC. Placeholder timestamp: the source gives only the Dec 7 session date, not an exact publication time."
+  },
+  {
+   "symbols": [
+    "EURUSD",
+    "BTCUSD",
+    "MACRO"
+   ],
+   "headline": "US 10-year yield drops to 5.01%; dollar falls while euro and Bitcoin rebound ahead of Fed decision",
+   "source": "https://note.com/nk_advisory/n/ne75096d36fd7?hl=en",
+   "published_at": "2026-12-07T23:59:00+00:00",
+   "tone": 0.2,
+   "relevance": "medium",
+   "note": "Falling yields and a weaker dollar before the FOMC. Same source and same placeholder timestamp caveat as above."
+  }
+ ],
+ "views": {
+  "NVDAUSUSD": {
+   "tone": -0.3,
+   "event_risk": "high",
+   "reason": "Fell over 5% on Dec 7; FOMC expected Dec 9"
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.3,
+   "event_risk": "high",
+   "reason": "Nasdaq -1.74% on tech selling; FOMC ahead"
+  },
+  "USA500IDXUSD": {
+   "tone": -0.2,
+   "event_risk": "high",
+   "reason": "S&P 500 -1.21%; FOMC ahead"
+  },
+  "EURUSD": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "Dollar weaker and euro rebounding before the FOMC; level not verified"
+  },
+  "BTCUSD": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "Rebound reported before the FOMC; level not verified"
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "FOMC decision expected about Dec 9; US 10-year yield at 5.01%"
+  }
+ }
+}

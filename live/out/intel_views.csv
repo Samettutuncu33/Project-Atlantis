@@ -1,5 +1,7 @@
 symbol,name,tone,event_risk,reason
-NVDAUSUSD,NVIDIA,-0.5,high,"Led the AI sell-off; reported 10-Q delay citing control weaknesses (date-only source, not in items)."
-USATECHIDXUSD,Nasdaq 100 index,-0.4,high,Fell 2.6% on AI worries and weak payrolls; Fed decision expected next week.
-USA500IDXUSD,S&P 500 index,-0.3,high,Fell 1.5%; Fed hike still expected next week.
-MACRO,MACRO,0.0,high,Weak payrolls vs. expected Fed hike next week; exact FOMC date not verified.
+NVDAUSUSD,NVIDIA,-0.3,high,Fell over 5% on Dec 7; FOMC expected Dec 9
+USATECHIDXUSD,Nasdaq 100 index,-0.3,high,Nasdaq -1.74% on tech selling; FOMC ahead
+USA500IDXUSD,S&P 500 index,-0.2,high,S&P 500 -1.21%; FOMC ahead
+EURUSD,Euro / US dollar,0.1,high,Dollar weaker and euro rebounding before the FOMC; level not verified
+BTCUSD,Bitcoin,0.1,high,Rebound reported before the FOMC; level not verified
+MACRO,MACRO,0.0,high,FOMC decision expected about Dec 9; US 10-year yield at 5.01%

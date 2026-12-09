@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-08",
+ "made_at": "2026-12-09T04:52:26+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Markets are positioned for a widely expected 25bp Fed hike on Dec 9 (19:00 UTC); the US 10-year yield ended near 5.02% and USD/JPY rose to 160.78. The S&P 500 rose 0.32% on Dec 8 as software gains (Microsoft +~4%) offset chip losses, after a sharp sell-off on Dec 7. NVIDIA fell ~5.7% on Dec 7 after delaying its quarterly filing and disclosing internal-control weaknesses; it slipped again on Dec 8 and faces a Wednesday filing deadline. WTI rose to about $82.7 after a Qatari LNG tanker attack, though surplus concerns weighed earlier in the session; gold eased below $3,800 and Bitcoin held near $47k ahead of the Fed.",
+ "calendar": [
+  {
+   "when": "2026-12-09T19:00:00+00:00",
+   "event": "FOMC rate decision (25bp hike widely expected)",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "AUDUSD",
+    "USDCHF",
+    "USDCAD",
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "XAUUSD",
+    "BTCUSD"
+   ],
+   "source": "https://forexdecider.com/rates"
+  },
+  {
+   "when": "2026-12-09T00:00:00+00:00",
+   "event": "NVIDIA deadline to file delayed quarterly report",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD"
+   ],
+   "source": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "MACRO"
+   ],
+   "headline": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+   "published_at": "2026-12-08T22:30:00+00:00",
+   "tone": 0.1,
+   "relevance": "high",
+   "note": "Modest rebound before the Fed; chips lagged."
+  },
+  {
+   "symbols": [
+    "USDJPY",
+    "MACRO",
+    "LIGHTCMDUSD",
+    "XAUUSD",
+    "GBPUSD"
+   ],
+   "headline": "Financial & Forex Market Recap: Dec. 8, 2026",
+   "source": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-08",
+   "published_at": "2026-12-08T22:00:00+00:00",
+   "tone": 0.1,
+   "relevance": "high",
+   "note": "US 10y ~5.02%, USD/JPY 160.78, WTI +1.19%, gold -0.68%. Publication time is approximate (article date only)."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock Market News for Dec 8, 2026",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html",
+   "published_at": "2026-12-08T13:27:00+00:00",
+   "tone": -0.5,
+   "relevance": "high",
+   "note": "NVDA -5.7% on Dec 7 after delaying its filing and disclosing internal-control weaknesses; VIX at 23.26."
+  },
+  {
+   "symbols": [
+    "MSFTUSUSD",
+    "GOOGLUSUSD"
+   ],
+   "headline": "Closing Tape: Tuesday, December 8, 2026",
+   "source": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-08",
+   "published_at": "2026-12-08T21:15:00+00:00",
+   "tone": 0.2,
+   "relevance": "medium",
+   "note": "MSFT +3.99% to $476.88; GOOGL -1.11% to $284.55."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "MSFTUSUSD"
+   ],
+   "headline": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
+   "source": "https://247wallst.com/investing/2026/12/08/nvidia-just-lost-its-top-3-spot-microsoft-passed-it-in-market-cap/",
+   "published_at": "2026-12-08T12:00:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "Microsoft passed NVIDIA in market cap. Publication time is approximate (article date only)."
+  },
+  {
+   "symbols": [
+    "AAPLUSUSD",
+    "NVDAUSUSD",
+    "MSFTUSUSD"
+   ],
+   "headline": "Stock Market Today, December 8, 2026: U.S. Stocks Edge Higher Before the Fed as Tesla's Slide Deepens",
+   "source": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
+   "published_at": "2026-12-08T22:00:00+00:00",
+   "tone": 0.0,
+   "relevance": "medium",
+   "note": "Apple +1.3%, MSFT +4%, NVDA -0.9%; NVDA filing deadline is Wednesday. Publication time is approximate (article date only)."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Bitcoin Price, 8 December 2026: BTC Steadies Before Fed",
+   "source": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-8-december-2026",
+   "published_at": "2026-12-08T06:30:00+00:00",
+   "tone": 0.0,
+   "relevance": "medium",
+   "note": "BTC ~$47,365 at 06:04 UTC, -1% over 24h. Publication time is approximate (article cites 06:04 UTC data)."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil prices steady as surplus concern outweighs Hormuz shipping risk",
+   "source": "https://www.brecorder.com/news/40452589/oil-prices-steady-as-surplus-concern-outweighs-hormuz-shipping-risk",
+   "published_at": "2026-12-08T11:03:00+00:00",
+   "tone": -0.1,
+   "relevance": "medium",
+   "note": "Brent ~$90; supply-surplus fears vs Hormuz risk. Publication time assumes the page's 04:03pm stamp is PKT (UTC+5)."
+  },
+  {
+   "symbols": [
+    "XAUUSD"
+   ],
+   "headline": "Gold Slips To $3,779 Ahead Of Wednesday's Fed Decision While Silver Firms Near $46",
+   "source": "https://www.usagold.com/daily-precious-metals-market-report-december-8-2026/",
+   "published_at": "2026-12-08T21:00:00+00:00",
+   "tone": -0.1,
+   "relevance": "medium",
+   "note": "Gold below $3,800 with firm yields and a hike expected. Publication time is approximate (article date only)."
+  }
+ ],
+ "views": {
+  "NVDAUSUSD": {
+   "tone": -0.4,
+   "event_risk": "high",
+   "reason": "Delayed filing, internal-control weaknesses, Dec 9 deadline."
+  },
+  "MSFTUSUSD": {
+   "tone": 0.2,
+   "event_risk": "normal",
+   "reason": "Led the Dec 8 software rebound (+~4%)."
+  },
+  "AAPLUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Up ~1.3% on Dec 8."
+  },
+  "GOOGLUSUSD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "-1.1% on Dec 8."
+  },
+  "USA500IDXUSD": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Fed hike decision Dec 9; 10y yield above 5%."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.1,
+   "event_risk": "high",
+   "reason": "Chip weakness plus the Fed decision."
+  },
+  "USDJPY": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "160.78 on Fed-BoJ rate gap; Fed decision Dec 9."
+  },
+  "XAUUSD": {
+   "tone": -0.1,
+   "event_risk": "high",
+   "reason": "Firm yields and a hike expected."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Tanker attack vs surplus fears."
+  },
+  "BTCUSD": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Steady near $47k before the Fed."
+  }
+ }
+}

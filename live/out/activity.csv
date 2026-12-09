@@ -1,15 +1,15 @@
 at,agent,level,msg
-2026-12-09T05:01:23+00:00,learning,info,"Account E: 48,815 predictions scored so far, recent hit rate 37%"
-2026-12-09T05:01:23+00:00,learning,info,"Account F: 83,683 predictions scored so far, recent hit rate 40%"
-2026-12-09T05:01:23+00:00,learning,info,"Account G: 1,319 predictions scored so far, recent hit rate 40%"
-2026-12-09T05:01:23+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-09T05:01:23+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-09T05:01:23+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-09T05:01:23+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-09T05:01:23+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-09T05:01:23+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-09T05:01:23+00:00,checks,error,Run finished: 79 of 85 checks passed
-2026-12-09T05:01:22+00:00,analyst,info,"AI analyst (hourly, account F): 15 predictions for hour 2026-12-09T03 · track record: 547 predictions scored, hit rate 46%"
+2026-12-09T18:53:16+00:00,learning,info,"Account E: 48,815 predictions scored so far, recent hit rate 37%"
+2026-12-09T18:53:16+00:00,learning,info,"Account F: 83,898 predictions scored so far, recent hit rate 46%"
+2026-12-09T18:53:16+00:00,learning,info,"Account G: 1,319 predictions scored so far, recent hit rate 46%"
+2026-12-09T18:53:16+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-09T18:53:16+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-09T18:53:16+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-09T18:53:16+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-09T18:53:16+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-09T18:53:16+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-09T18:53:16+00:00,checks,error,Run finished: 79 of 85 checks passed
+2026-12-09T18:53:15+00:00,analyst,info,"AI analyst (hourly, account F): 14 predictions for hour 2026-12-09T17 · track record: 567 predictions scored, hit rate 44%"
 2026-12-09T04:52:36+00:00,analyst,info,"AI analyst (daily, account E): 20 predictions for bar 2026-12-08 · track record: 237 predictions scored, hit rate 52%"
 2026-12-09T04:52:26+00:00,news,info,"News brief for 2026-12-08: 9 dated, sourced items kept of 9"
 2026-12-07T01:00:00+00:00,broker,info,"Account F sold 0.3 Nikkei 225 index (Japan) at 59,797.5 (simulated)"

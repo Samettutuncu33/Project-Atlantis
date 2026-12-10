@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-09",
+ "made_at": "2026-12-10T08:18:31+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "The Federal Reserve raised its benchmark rate by 25 bp at its final 2026 meeting, its second hike this year, in a unanimous vote, and signalled two more hikes in 2027. The statement said the move would help support a timely return of inflation to 2%. US equities reportedly moved lower after the decision. The search budget was exhausted after one query, so other central banks, single stocks, crypto, oil, gold and non-US indices were not covered, and the economic calendar could not be sourced.",
+ "calendar": [],
+ "items": [
+  {
+   "symbols": [
+    "MACRO",
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "EURUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "headline": "Fed raises rates by 25 bp, signals two more hikes coming in 2027",
+   "source": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "published_at": "2026-12-09T19:00:00+00:00",
+   "tone": -0.3,
+   "relevance": "high",
+   "note": "Hawkish surprise-style tightening with forward guidance for more hikes; source reports equities fell after the decision. Date from URL; time assumed to be the standard 2pm ET decision release. Tone is negative for equities and gold; likely USD-supportive (EURUSD down, USDJPY up), which is an inferen"
+  }
+ ],
+ "views": {
+  "USA500IDXUSD": {
+   "tone": -0.3,
+   "event_risk": "high",
+   "reason": "Fed hiked 25 bp and signalled two more 2027 hikes; stocks moved lower post-decision per CNBC."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.3,
+   "event_risk": "high",
+   "reason": "Rate-sensitive growth index; same Fed hawkish signal."
+  },
+  "EURUSD": {
+   "tone": -0.15,
+   "event_risk": "high",
+   "reason": "Fed tightening is typically USD-supportive; inferred, not sourced."
+  },
+  "USDJPY": {
+   "tone": 0.15,
+   "event_risk": "high",
+   "reason": "Wider rate gap after the Fed hike; inferred, not sourced."
+  },
+  "XAUUSD": {
+   "tone": -0.15,
+   "event_risk": "high",
+   "reason": "Higher real rates expected; inferred, not sourced."
+  }
+ }
+}

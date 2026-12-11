@@ -1,6 +1,1 @@
-symbol,name,tone,event_risk,reason
-USA500IDXUSD,S&P 500 index,-0.3,high,Fed hiked 25 bp and signalled two more 2027 hikes; stocks moved lower post-decision per CNBC.
-USATECHIDXUSD,Nasdaq 100 index,-0.3,high,Rate-sensitive growth index; same Fed hawkish signal.
-EURUSD,Euro / US dollar,-0.15,high,"Fed tightening is typically USD-supportive; inferred, not sourced."
-USDJPY,US dollar / Japanese yen,0.15,high,"Wider rate gap after the Fed hike; inferred, not sourced."
-XAUUSD,Gold,-0.15,high,"Higher real rates expected; inferred, not sourced."
+

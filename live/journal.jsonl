@@ -71,3 +71,4 @@
 {"account": "D", "ts": "2026-12-02T00:00:00+00:00", "symbol": "USDJPY", "side": "BUY", "qty": 1000.0, "price": 160.729}
 {"account": "F", "ts": "2026-12-04T03:00:00+00:00", "symbol": "JPNIDXJPY", "side": "BUY", "qty": 0.3, "price": 60847.583}
 {"account": "F", "ts": "2026-12-07T01:00:00+00:00", "symbol": "JPNIDXJPY", "side": "SELL", "qty": 0.3, "price": 59797.468}
+{"account": "F", "ts": "2026-12-10T16:00:00+00:00", "symbol": "JPNIDXJPY", "side": "BUY", "qty": 0.3, "price": 59067.481}

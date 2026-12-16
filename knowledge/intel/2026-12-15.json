@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-15",
+ "made_at": "2026-12-16T05:23:02+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Data collection failed this cycle: the search limit was used up before any results from the last 72 hours could be read, so there are no news items or calendar events. The only source found (CNBC, 2026-12-09) reports the Fed raised rates at its final 2026 meeting, its second hike of the year, and signalled two more hikes in 2027. That date is outside the 72-hour window, so it is background only. All views are neutral placeholders because there is no data.",
+ "calendar": [],
+ "items": [],
+ "views": {
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified items from the last 72 hours; background only: Fed hiked on 2026-12-09 and signalled more 2027 hikes (CNBC)."
+  },
+  "EURUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "GBPUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "AUDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "USDCHF": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "USDCAD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "BTCUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "ETHUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "AAPLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "MSFTUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "NVDAUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "AMZNUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "GOOGLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "USA500IDXUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "DEUIDXEUR": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "GBRIDXGBP": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "JPNIDXJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  },
+  "XAUUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified data."
+  }
+ }
+}

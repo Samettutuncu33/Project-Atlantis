@@ -1,13 +1,13 @@
 # Atlantis status (SIMULATION ONLY)
 
-Last run: 2026-12-16T16:23:56+00:00 · last bar: 2026-12-15 · mode: **RUNNING** · Claude API spend this month: **$3.81**
+Last run: 2026-12-16T23:23:11+00:00 · last bar: 2026-12-15 · mode: **RUNNING** · Claude API spend this month: **$3.83**
 
 | Account | Strategy | Equity $ | Return % | Fills | Open positions | Max drawdown % |
 |---|---|---|---|---|---|---|
 | A | Trend 12m · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
-| B | Trend 12m · min ticket | 248.86 | +24.43 | 6 | 4 | -21.5 |
+| B | Trend 12m · min ticket | 247.87 | +23.93 | 6 | 4 | -21.5 |
 | C | Breakout 55/20 · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
-| D | Breakout 55/20 · min ticket | 347.49 | +73.74 | 6 | 4 | -5.4 |
+| D | Breakout 55/20 · min ticket | 346.51 | +73.25 | 6 | 4 | -5.4 |
 | E | Atlantis Adaptive · multi-asset, self-learning | 182.80 | -8.60 | 2 | 2 | -10.3 |
 | F | Atlantis Intraday · hourly, news + daily/weekly context | 201.64 | +0.82 | 57 | 0 | -7.8 |
 | G | Atlantis AI team · research agents decide, Atlantis approves | 193.62 | -3.19 | 4 | 0 | -4.6 |
@@ -16,15 +16,15 @@ Last run: 2026-12-16T16:23:56+00:00 · last bar: 2026-12-15 · mode: **RUNNING**
 
 | Account | Name | Qty | Value $ | P&L $ |
 |---|---|---|---|---|
-| B | Euro / US dollar | -1000.0 | 1176.03 | 53.84 |
-| B | British pound / US dollar | -1000.0 | 1328.71 | 27.34 |
-| B | US dollar / Japanese yen | 1000.0 | 999.99 | 25.49 |
-| B | Australian dollar / US dollar | -1000.0 | 686.19 | 23.95 |
-| D | Euro / US dollar | -1000.0 | 1176.03 | 53.84 |
-| D | Australian dollar / US dollar | -1000.0 | 745.81 | 53.76 |
-| D | British pound / US dollar | -1000.0 | 1362.77 | 44.37 |
-| D | US dollar / Japanese yen | 1000.0 | 999.99 | 8.6 |
-| E | Nikkei 225 index (Japan) | 0.3 | 105.91 | -6.31 |
+| B | Euro / US dollar | -1000.0 | 1177.34 | 55.15 |
+| B | British pound / US dollar | -1000.0 | 1326.41 | 25.04 |
+| B | US dollar / Japanese yen | 1000.0 | 999.87 | 26.11 |
+| B | Australian dollar / US dollar | -1000.0 | 685.57 | 23.33 |
+| D | Euro / US dollar | -1000.0 | 1177.34 | 55.15 |
+| D | Australian dollar / US dollar | -1000.0 | 745.19 | 53.14 |
+| D | British pound / US dollar | -1000.0 | 1360.47 | 42.07 |
+| D | US dollar / Japanese yen | 1000.0 | 999.87 | 9.23 |
+| E | Nikkei 225 index (Japan) | 0.3 | 105.83 | -6.3 |
 | E | WTI crude oil | 1.0 | 75.9 | -10.57 |
 
 ## Last fills

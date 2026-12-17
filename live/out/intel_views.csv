@@ -1,22 +1,22 @@
 symbol,name,tone,event_risk,reason
-MACRO,MACRO,0.0,normal,No verified items from the last 72 hours; background only: Fed hiked on 2026-12-09 and signalled more 2027 hikes (CNBC).
-EURUSD,Euro / US dollar,0.0,normal,No verified data.
-GBPUSD,British pound / US dollar,0.0,normal,No verified data.
-USDJPY,US dollar / Japanese yen,0.0,normal,No verified data.
-AUDUSD,Australian dollar / US dollar,0.0,normal,No verified data.
-USDCHF,US dollar / Swiss franc,0.0,normal,No verified data.
-USDCAD,US dollar / Canadian dollar,0.0,normal,No verified data.
-BTCUSD,Bitcoin,0.0,normal,No verified data.
-ETHUSD,Ethereum,0.0,normal,No verified data.
-AAPLUSUSD,Apple,0.0,normal,No verified data.
-MSFTUSUSD,Microsoft,0.0,normal,No verified data.
-NVDAUSUSD,NVIDIA,0.0,normal,No verified data.
-AMZNUSUSD,Amazon,0.0,normal,No verified data.
-GOOGLUSUSD,Alphabet (Google),0.0,normal,No verified data.
-USA500IDXUSD,S&P 500 index,0.0,normal,No verified data.
-USATECHIDXUSD,Nasdaq 100 index,0.0,normal,No verified data.
-DEUIDXEUR,DAX 40 index (Germany),0.0,normal,No verified data.
-GBRIDXGBP,FTSE 100 index (UK),0.0,normal,No verified data.
-JPNIDXJPY,Nikkei 225 index (Japan),0.0,normal,No verified data.
-LIGHTCMDUSD,WTI crude oil,0.0,normal,No verified data.
-XAUUSD,Gold,0.0,normal,No verified data.
+EURUSD,Euro / US dollar,0.0,high,"ECB decision Dec 17, hike to 2.75% expected; dollar firmed Dec 16."
+GBPUSD,British pound / US dollar,0.0,high,BoE decision Dec 17 12:00 UTC.
+USDJPY,US dollar / Japanese yen,0.0,high,"BoJ decision Dec 18, hike from 1.25% expected."
+AUDUSD,Australian dollar / US dollar,0.0,normal,No dated AUD-specific news found.
+USDCHF,US dollar / Swiss franc,0.0,normal,No dated CHF-specific news found.
+USDCAD,US dollar / Canadian dollar,0.0,normal,Oil rebound is a mild CAD factor; no direct news.
+BTCUSD,Bitcoin,-0.2,normal,"Down ~$1.3k d/d near $44k, failed at resistance."
+ETHUSD,Ethereum,0.0,normal,"Around $1,400, mixed signals."
+AAPLUSUSD,Apple,-0.1,normal,Declined in Dec 14 tech sell-off.
+MSFTUSUSD,Microsoft,-0.2,normal,Fell nearly 3% Dec 14; mega-cap losses noted.
+NVDAUSUSD,NVIDIA,0.1,normal,Rebounded Dec 16 after ~50% drawdown from October peak; Amazon financing terms reported.
+AMZNUSUSD,Amazon,0.1,normal,Nvidia extended payment terms on AI chips.
+GOOGLUSUSD,Alphabet (Google),-0.1,normal,Retreated Dec 14 with mega-caps.
+USA500IDXUSD,S&P 500 index,0.1,high,Rebounded 1.2% Dec 16; central bank decisions and US data Dec 17-18.
+USATECHIDXUSD,Nasdaq 100 index,0.1,high,Chip-led bounce after steep sell-off.
+DEUIDXEUR,DAX 40 index (Germany),0.0,high,ECB decision Dec 17; no direct DAX news found.
+GBRIDXGBP,FTSE 100 index (UK),0.0,high,BoE decision Dec 17; no direct FTSE news found.
+JPNIDXJPY,Nikkei 225 index (Japan),0.0,high,BoJ decision Dec 18; no direct Nikkei news found.
+LIGHTCMDUSD,WTI crude oil,0.3,normal,"Gulf tanker attacks and unexpected US crude draw, though still near four-month lows."
+XAUUSD,Gold,-0.3,normal,Fell ~2.7% on Dec 16 on stronger dollar and US real yield at 2.81%.
+MACRO,MACRO,0.0,high,ECB/BoE Dec 17 and BoJ Dec 18 decisions following Fed hike to 4.00-4.25%.

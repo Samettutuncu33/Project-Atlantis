@@ -1,1 +1,6 @@
-
+when,event,region,importance,symbols,source
+2026-12-17T09:00:00+00:00,Norges Bank rate decision (expected hold 4.50%),NO,low,MACRO,https://interestratedecision.com/calendar/
+2026-12-17T12:00:00+00:00,Bank of England rate decision (Bank Rate 4.00%; hike expected),UK,high,"GBPUSD, GBRIDXGBP",https://pomegra.io/news/ecb-policy-rate-boe-and-boj-hikes-due-this-week
+2026-12-17T12:15:00+00:00,"ECB rate decision (deposit rate 2.50%, Reuters poll expects 2.75%), Lagarde press conference to follow",EU,high,"EURUSD, DEUIDXEUR",https://pomegra.io/news/ecb-policy-rate-boe-and-boj-hikes-due-this-week
+2026-12-17T13:30:00+00:00,"US weekly jobless claims, housing starts/permits (Nov), Philadelphia Fed manufacturing",US,medium,"USA500IDXUSD, USATECHIDXUSD, EURUSD, USDJPY",https://quantumvest.io/uploads/1796159173_December_2026_Economic_Calendar_byWeek.pdf
+2026-12-18T00:00:00+00:00,Bank of Japan rate decision (policy rate 1.25%; hike expected),JP,high,"USDJPY, JPNIDXJPY",https://www.fxbrokertrust.com/insights/boe-ecb-and-boj-take-centre-stage-in-this-weeks-central-bank-bonanza

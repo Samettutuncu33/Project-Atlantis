@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-16",
+ "made_at": "2026-12-17T10:28:31+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "US equities rebounded on Dec 16 (S&P 500 +1.2%, Nasdaq Composite +1.5%) led by chips after Nvidia had lost about half its market cap since its October peak; Bloomberg reported the dollar advanced. The ECB and BoE decide on Dec 17 and the BoJ on Dec 18, with 25bp hikes widely expected after the Fed raised to 4.00-4.25% on Dec 9. Brent rose 3.6% to $86.18 on Gulf tanker attacks and an unexpected US crude draw but remains near four-month lows. COMEX gold fell $99.30 to $3,638.80 on a stronger dollar and rising real yields. Bitcoin traded near $44k, down on the day, while Ether was around $1,400.",
+ "calendar": [
+  {
+   "when": "2026-12-17T09:00:00+00:00",
+   "event": "Norges Bank rate decision (expected hold 4.50%)",
+   "region": "NO",
+   "importance": "low",
+   "symbols": [
+    "MACRO"
+   ],
+   "source": "https://interestratedecision.com/calendar/"
+  },
+  {
+   "when": "2026-12-17T12:00:00+00:00",
+   "event": "Bank of England rate decision (Bank Rate 4.00%; hike expected)",
+   "region": "UK",
+   "importance": "high",
+   "symbols": [
+    "GBPUSD",
+    "GBRIDXGBP"
+   ],
+   "source": "https://pomegra.io/news/ecb-policy-rate-boe-and-boj-hikes-due-this-week"
+  },
+  {
+   "when": "2026-12-17T12:15:00+00:00",
+   "event": "ECB rate decision (deposit rate 2.50%, Reuters poll expects 2.75%), Lagarde press conference to follow",
+   "region": "EU",
+   "importance": "high",
+   "symbols": [
+    "EURUSD",
+    "DEUIDXEUR"
+   ],
+   "source": "https://pomegra.io/news/ecb-policy-rate-boe-and-boj-hikes-due-this-week"
+  },
+  {
+   "when": "2026-12-17T13:30:00+00:00",
+   "event": "US weekly jobless claims, housing starts/permits (Nov), Philadelphia Fed manufacturing",
+   "region": "US",
+   "importance": "medium",
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "EURUSD",
+    "USDJPY"
+   ],
+   "source": "https://quantumvest.io/uploads/1796159173_December_2026_Economic_Calendar_byWeek.pdf"
+  },
+  {
+   "when": "2026-12-18T00:00:00+00:00",
+   "event": "Bank of Japan rate decision (policy rate 1.25%; hike expected)",
+   "region": "JP",
+   "importance": "high",
+   "symbols": [
+    "USDJPY",
+    "JPNIDXJPY"
+   ],
+   "source": "https://www.fxbrokertrust.com/insights/boe-ecb-and-boj-take-centre-stage-in-this-weeks-central-bank-bonanza"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
+   "published_at": "2026-12-16T21:03:00+00:00",
+   "tone": 0.3,
+   "relevance": "high",
+   "note": "Chip-led rebound after Nvidia had erased 50% of market cap since October peak; MSFT/GOOGL/AAPL have also shed large value."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "EURUSD",
+    "USDJPY"
+   ],
+   "headline": "Tech Propels US Stocks Higher; Dollar Advances: Markets Wrap",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+   "published_at": "2026-12-16T15:14:00+00:00",
+   "tone": 0.2,
+   "relevance": "high",
+   "note": "S&P 500 +0.5%, Nasdaq 100 +1.5% intraday; dollar firmer."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+   "source": "https://cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "published_at": "2026-12-16T21:00:00+00:00",
+   "tone": 0.2,
+   "relevance": "medium",
+   "note": "S&P 500 +1.2%, Nasdaq +1.5% on Dec 16; S&P YTD only +1.9%. Publication time approximate (US close)."
+  },
+  {
+   "symbols": [
+    "MSFTUSUSD",
+    "GOOGLUSUSD",
+    "AAPLUSUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html",
+   "published_at": "2026-12-14T13:38:00+00:00",
+   "tone": -0.3,
+   "relevance": "medium",
+   "note": "MSFT fell nearly 3%; GOOGL and AAPL also declined during chip sell-off."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "AMZNUSUSD"
+   ],
+   "headline": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+   "source": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412",
+   "published_at": "2026-12-15T00:14:00+00:00",
+   "tone": 0.0,
+   "relevance": "medium",
+   "note": "Vendor financing supports AMZN AI build but raises questions on NVDA receivables; timezone of stamp uncertain."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil prices rise 3% on Middle East tanker attacks",
+   "source": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html",
+   "published_at": "2026-12-16T20:34:00+00:00",
+   "tone": 0.4,
+   "relevance": "high",
+   "note": "Brent settled $86.18 (+3.6%), WTI $78.34 (+~3%); unexpected US crude draw."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil prices rise more than 1% but remain near four-month lows",
+   "source": "https://www.kitco.com/news/off-the-wire/2026-12-16/oil-prices-rise-more-1-remain-near-four-month-lows",
+   "published_at": "2026-12-16T12:26:00+00:00",
+   "tone": 0.2,
+   "relevance": "medium",
+   "note": "Gains capped by demand/oversupply concerns."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil prices edge higher on US inventory draw",
+   "source": "https://www.brecorder.com/news/40453873/oil-prices-edge-higher-on-us-inventory-draw",
+   "published_at": "2026-12-16T02:46:00+00:00",
+   "tone": 0.2,
+   "relevance": "low",
+   "note": "Early-session Brent $83.58 on inventory draw."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Current price of Bitcoin for Dec. 16, 2026",
+   "source": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
+   "published_at": "2026-12-16T11:45:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "BTC $43,956.63, down $1,327.91 day-on-day and ~$43.9k lower y/y."
+  },
+  {
+   "symbols": [
+    "BTCUSD",
+    "ETHUSD"
+   ],
+   "headline": "Crypto Daily Market Report \u2013 December 16, 2026",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
+   "published_at": "2026-12-16T02:20:09+00:00",
+   "tone": -0.1,
+   "relevance": "low",
+   "note": "BTC retreated from ~$46.8k to ~$43.7k low, failed at resistance; ETH ~$1,400. Release time timezone not stated."
+  },
+  {
+   "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "MACRO"
+   ],
+   "headline": "BOE, ECB and BOJ Take Centre Stage in This Week's Central Bank Bonanza",
+   "source": "https://www.fxbrokertrust.com/insights/boe-ecb-and-boj-take-centre-stage-in-this-weeks-central-bank-bonanza",
+   "published_at": "2026-12-15T13:41:00+00:00",
+   "tone": 0.0,
+   "relevance": "high",
+   "note": "BoE/ECB decide Dec 17, BoJ Dec 18; hikes widely expected, outcome vs. pricing drives FX."
+  }
+ ],
+ "views": {
+  "EURUSD": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "ECB decision Dec 17, hike to 2.75% expected; dollar firmed Dec 16."
+  },
+  "GBPUSD": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "BoE decision Dec 17 12:00 UTC."
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "BoJ decision Dec 18, hike from 1.25% expected."
+  },
+  "AUDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated AUD-specific news found."
+  },
+  "USDCHF": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated CHF-specific news found."
+  },
+  "USDCAD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Oil rebound is a mild CAD factor; no direct news."
+  },
+  "BTCUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "Down ~$1.3k d/d near $44k, failed at resistance."
+  },
+  "ETHUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Around $1,400, mixed signals."
+  },
+  "AAPLUSUSD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Declined in Dec 14 tech sell-off."
+  },
+  "MSFTUSUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "Fell nearly 3% Dec 14; mega-cap losses noted."
+  },
+  "NVDAUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Rebounded Dec 16 after ~50% drawdown from October peak; Amazon financing terms reported."
+  },
+  "AMZNUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Nvidia extended payment terms on AI chips."
+  },
+  "GOOGLUSUSD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Retreated Dec 14 with mega-caps."
+  },
+  "USA500IDXUSD": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "Rebounded 1.2% Dec 16; central bank decisions and US data Dec 17-18."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "Chip-led bounce after steep sell-off."
+  },
+  "DEUIDXEUR": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "ECB decision Dec 17; no direct DAX news found."
+  },
+  "GBRIDXGBP": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "BoE decision Dec 17; no direct FTSE news found."
+  },
+  "JPNIDXJPY": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "BoJ decision Dec 18; no direct Nikkei news found."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.3,
+   "event_risk": "normal",
+   "reason": "Gulf tanker attacks and unexpected US crude draw, though still near four-month lows."
+  },
+  "XAUUSD": {
+   "tone": -0.3,
+   "event_risk": "normal",
+   "reason": "Fell ~2.7% on Dec 16 on stronger dollar and US real yield at 2.81%."
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "ECB/BoE Dec 17 and BoJ Dec 18 decisions following Fed hike to 4.00-4.25%."
+  }
+ }
+}

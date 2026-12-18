@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-17",
+ "made_at": "2026-12-18T00:31:14+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "The ECB raised its three key rates by 25bp on Dec 17, taking the deposit rate to 2.75%, its third hike of 2026, and raised its 2027 inflation forecasts, citing a persistent energy shock. On Dec 17 an AI-led rally lifted the S&P 500 3.05% to about 7,198, led by Nvidia (up nearly 12%); the dollar index fell to 106.04 while the US 10-year yield rose to about 4.995%. WTI rose about 2.9% to around $81.48 after Gulf tanker attacks, and gold traded near $3,676/oz, up on the day. Bitcoin rebounded to about $45.6k but remains in a daily downtrend. Next week is shortened by holidays; the main events are final US Q3 GDP and November core PCE on Dec 23, plus early stock-market closes on Dec 24.",
+ "calendar": [
+  {
+   "when": "2026-12-21T00:00:00+00:00",
+   "event": "People's Bank of China meeting",
+   "region": "CN",
+   "importance": "medium",
+   "symbols": [
+    "AUDUSD",
+    "MACRO"
+   ],
+   "source": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+  },
+  {
+   "when": "2026-12-21T00:00:00+00:00",
+   "event": "Bank of Japan governor speech (scheduled during week)",
+   "region": "JP",
+   "importance": "medium",
+   "symbols": [
+    "USDJPY",
+    "JPNIDXJPY"
+   ],
+   "source": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+  },
+  {
+   "when": "2026-12-23T00:00:00+00:00",
+   "event": "US Q3 GDP (final) and November core PCE price index",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "EURUSD",
+    "USDJPY",
+    "XAUUSD",
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "MACRO"
+   ],
+   "source": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+  },
+  {
+   "when": "2026-12-24T00:00:00+00:00",
+   "event": "US and European stock exchanges close early (Christmas Eve)",
+   "region": "US",
+   "importance": "medium",
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "DEUIDXEUR",
+    "GBRIDXGBP"
+   ],
+   "source": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "EURUSD",
+    "DEUIDXEUR",
+    "MACRO"
+   ],
+   "headline": "ECB raises three key interest rates by 25 basis points; deposit rate to 2.75%",
+   "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "tone": 0.2,
+   "relevance": "high",
+   "note": "Third hike of 2026, in line with expectations; 2027 inflation projections raised and policy kept data-dependent. Date-only publication time (press release dated Dec 17)."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Nvidia jumps nearly 12%, S&P 500 rises 3.05% to about 7,198 in AI-led rally",
+   "source": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "tone": 0.6,
+   "relevance": "high",
+   "note": "Second-best S&P 500 day of the year; risk-on mood. Date-only publication time."
+  },
+  {
+   "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "MACRO"
+   ],
+   "headline": "Dollar index slips to 106.04 as US 10-year yield climbs to about 4.995%",
+   "source": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "tone": 0.0,
+   "relevance": "medium",
+   "note": "Dollar weaker on risk-on mood even as yields rose. Date-only publication time."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "WTI rises about 2.9% to roughly $81.48 after Hormuz/Gulf tanker attacks",
+   "source": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "tone": 0.4,
+   "relevance": "high",
+   "note": "Supply-risk premium from Middle East tanker attacks. Date-only publication time."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Nvidia stock jumps 9% as Lutnick testifies on export controls, Micron earnings on deck",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "published_at": "2026-12-17T17:25:00+00:00",
+   "tone": 0.4,
+   "relevance": "high",
+   "note": "Export-control testimony from the Commerce Secretary adds policy-headline risk for chipmakers."
+  },
+  {
+   "symbols": [
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Micron beats again but tones down its memory outlook, and shares fall",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-17#update-wp:40263",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "tone": -0.1,
+   "relevance": "medium",
+   "note": "Softer memory guidance is a mixed signal for AI hardware demand. Date-only publication time."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "MACRO"
+   ],
+   "headline": "US stocks close higher Wednesday; data signal another Fed hike next month",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html",
+   "published_at": "2026-12-17T12:57:00+00:00",
+   "tone": 0.1,
+   "relevance": "medium",
+   "note": "S&P 500 rose 1.2% on Dec 16; rate-hike expectations remain a headwind."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Bitcoin at $45,635.13, up $1,678.50 from the prior morning",
+   "source": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
+   "published_at": "2026-12-17T11:30:00+00:00",
+   "tone": 0.1,
+   "relevance": "medium",
+   "note": "Rebound within a broader daily downtrend, about $40.6k below its level a year earlier. Timestamp is the price snapshot stated in the article (6:30 a.m. ET)."
+  },
+  {
+   "symbols": [
+    "XAUUSD"
+   ],
+   "headline": "Spot gold at $3,676.28/oz, up 0.43%",
+   "source": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-17-110904457.html",
+   "published_at": "2026-12-17T11:00:00+00:00",
+   "tone": 0.1,
+   "relevance": "medium",
+   "note": "Modest gain; a weaker dollar was a support. Timestamp is the price snapshot stated in the article (6:00 a.m. ET)."
+  }
+ ],
+ "views": {
+  "EURUSD": {
+   "tone": 0.2,
+   "event_risk": "high",
+   "reason": "ECB hike plus weaker dollar; US PCE and GDP due Dec 23."
+  },
+  "GBPUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Moved on BoE decision (details not verified); dollar softer."
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Mixed: higher US yields vs weaker dollar; BoJ governor speech next week."
+  },
+  "AUDUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Risk-on and weaker dollar; PBoC meeting Dec 21."
+  },
+  "USDCHF": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Dollar index down."
+  },
+  "USDCAD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Higher oil and weaker dollar."
+  },
+  "BTCUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Rebound to about $45.6k within a daily downtrend."
+  },
+  "ETHUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news found."
+  },
+  "AAPLUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Broad tech rally; no company-specific news."
+  },
+  "MSFTUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Broad tech rally; no company-specific news."
+  },
+  "NVDAUSUSD": {
+   "tone": 0.5,
+   "event_risk": "high",
+   "reason": "Up nearly 12% on Dec 17; export-control headlines pending."
+  },
+  "AMZNUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Broad tech rally; no company-specific news."
+  },
+  "GOOGLUSUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "Broad tech rally; no company-specific news."
+  },
+  "USA500IDXUSD": {
+   "tone": 0.4,
+   "event_risk": "high",
+   "reason": "+3.05% on Dec 17; PCE on Dec 23; Fed hike expectations."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.4,
+   "event_risk": "high",
+   "reason": "AI/chip rebound; Micron's guidance was mixed."
+  },
+  "DEUIDXEUR": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "ECB hike vs global risk-on; no DAX-specific data found."
+  },
+  "GBRIDXGBP": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No FTSE-specific dated news found."
+  },
+  "JPNIDXJPY": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "US tech rally spillover possible; no dated Nikkei news found."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.3,
+   "event_risk": "high",
+   "reason": "Gulf tanker attacks lifted WTI to about $81.5."
+  },
+  "XAUUSD": {
+   "tone": 0.1,
+   "event_risk": "normal",
+   "reason": "About $3,676, up on a weaker dollar; higher yields a headwind."
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Global tightening (ECB, Fed) amid an energy shock; holiday-thin liquidity next week."
+  }
+ }
+}

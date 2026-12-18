@@ -1,8 +1,8 @@
 account,name,strategy,sizing,start_capital,equity,return_pct,cash,unrealised,realised,commissions,financing,conversion_fees,spread_cost_est,fills,rejects,open_positions,max_drawdown_pct,halted
 A,Trend 12m · conservative,tsmom_12m,conservative,200.0,200.0,0.0,200.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0.0,False
-B,Trend 12m · min ticket,tsmom_12m,min_ticket,200.0,228.53,14.26,118.15,110.38,-72.64,6.0,3.2091,0.0,0.24,6,0,4,-21.54,False
+B,Trend 12m · min ticket,tsmom_12m,min_ticket,200.0,228.75,14.38,118.06,110.69,-72.64,6.0,3.2993,0.0,0.24,6,0,4,-21.54,False
 C,Breakout 55/20 · conservative,donchian_55_20,conservative,200.0,200.0,0.0,200.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0.0,False
-D,Breakout 55/20 · min ticket,donchian_55_20,min_ticket,200.0,327.09,63.54,186.83,140.26,-4.6,6.0,2.5612,0.0115,0.12,6,0,4,-5.42,False
-E,"Atlantis Adaptive · multi-asset, self-learning",adaptive,"half Kelly, edge > cost",200.0,188.34,-5.83,199.67,-11.33,0.0,0.0,0.3316,0.0,0.03,2,0,2,-10.33,False
+D,Breakout 55/20 · min ticket,donchian_55_20,min_ticket,200.0,327.31,63.65,186.74,140.57,-4.6,6.0,2.653,0.0115,0.12,6,0,4,-5.39,False
+E,"Atlantis Adaptive · multi-asset, self-learning",adaptive,"half Kelly, edge > cost",200.0,193.04,-3.48,199.66,-6.62,0.0,0.0,0.3407,0.0,0.03,2,0,2,-10.33,False
 F,"Atlantis Intraday · hourly, news + daily/weekly context",intraday,"half Kelly, edge > cost",200.0,201.64,0.82,201.64,0.0,2.1,0.0,0.3505,0.102,0.64,57,0,0,-7.8,False
 G,"Atlantis AI team · research agents decide, Atlantis approves",team,"half Kelly, edge > cost",200.0,193.62,-3.19,193.62,0.0,-6.38,0.0,0.0,0.0,0.1,4,0,0,-4.62,False

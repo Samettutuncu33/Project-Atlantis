@@ -1,22 +1,22 @@
 symbol,name,tone,event_risk,reason
-EURUSD,Euro / US dollar,0.0,high,"ECB decision Dec 17, hike to 2.75% expected; dollar firmed Dec 16."
-GBPUSD,British pound / US dollar,0.0,high,BoE decision Dec 17 12:00 UTC.
-USDJPY,US dollar / Japanese yen,0.0,high,"BoJ decision Dec 18, hike from 1.25% expected."
-AUDUSD,Australian dollar / US dollar,0.0,normal,No dated AUD-specific news found.
-USDCHF,US dollar / Swiss franc,0.0,normal,No dated CHF-specific news found.
-USDCAD,US dollar / Canadian dollar,0.0,normal,Oil rebound is a mild CAD factor; no direct news.
-BTCUSD,Bitcoin,-0.2,normal,"Down ~$1.3k d/d near $44k, failed at resistance."
-ETHUSD,Ethereum,0.0,normal,"Around $1,400, mixed signals."
-AAPLUSUSD,Apple,-0.1,normal,Declined in Dec 14 tech sell-off.
-MSFTUSUSD,Microsoft,-0.2,normal,Fell nearly 3% Dec 14; mega-cap losses noted.
-NVDAUSUSD,NVIDIA,0.1,normal,Rebounded Dec 16 after ~50% drawdown from October peak; Amazon financing terms reported.
-AMZNUSUSD,Amazon,0.1,normal,Nvidia extended payment terms on AI chips.
-GOOGLUSUSD,Alphabet (Google),-0.1,normal,Retreated Dec 14 with mega-caps.
-USA500IDXUSD,S&P 500 index,0.1,high,Rebounded 1.2% Dec 16; central bank decisions and US data Dec 17-18.
-USATECHIDXUSD,Nasdaq 100 index,0.1,high,Chip-led bounce after steep sell-off.
-DEUIDXEUR,DAX 40 index (Germany),0.0,high,ECB decision Dec 17; no direct DAX news found.
-GBRIDXGBP,FTSE 100 index (UK),0.0,high,BoE decision Dec 17; no direct FTSE news found.
-JPNIDXJPY,Nikkei 225 index (Japan),0.0,high,BoJ decision Dec 18; no direct Nikkei news found.
-LIGHTCMDUSD,WTI crude oil,0.3,normal,"Gulf tanker attacks and unexpected US crude draw, though still near four-month lows."
-XAUUSD,Gold,-0.3,normal,Fell ~2.7% on Dec 16 on stronger dollar and US real yield at 2.81%.
-MACRO,MACRO,0.0,high,ECB/BoE Dec 17 and BoJ Dec 18 decisions following Fed hike to 4.00-4.25%.
+EURUSD,Euro / US dollar,0.2,high,ECB hike plus weaker dollar; US PCE and GDP due Dec 23.
+GBPUSD,British pound / US dollar,0.1,normal,Moved on BoE decision (details not verified); dollar softer.
+USDJPY,US dollar / Japanese yen,0.0,normal,Mixed: higher US yields vs weaker dollar; BoJ governor speech next week.
+AUDUSD,Australian dollar / US dollar,0.1,normal,Risk-on and weaker dollar; PBoC meeting Dec 21.
+USDCHF,US dollar / Swiss franc,-0.1,normal,Dollar index down.
+USDCAD,US dollar / Canadian dollar,-0.1,normal,Higher oil and weaker dollar.
+BTCUSD,Bitcoin,0.1,normal,Rebound to about $45.6k within a daily downtrend.
+ETHUSD,Ethereum,0.0,normal,No dated news found.
+AAPLUSUSD,Apple,0.1,normal,Broad tech rally; no company-specific news.
+MSFTUSUSD,Microsoft,0.1,normal,Broad tech rally; no company-specific news.
+NVDAUSUSD,NVIDIA,0.5,high,Up nearly 12% on Dec 17; export-control headlines pending.
+AMZNUSUSD,Amazon,0.1,normal,Broad tech rally; no company-specific news.
+GOOGLUSUSD,Alphabet (Google),0.1,normal,Broad tech rally; no company-specific news.
+USA500IDXUSD,S&P 500 index,0.4,high,+3.05% on Dec 17; PCE on Dec 23; Fed hike expectations.
+USATECHIDXUSD,Nasdaq 100 index,0.4,high,AI/chip rebound; Micron's guidance was mixed.
+DEUIDXEUR,DAX 40 index (Germany),0.0,normal,ECB hike vs global risk-on; no DAX-specific data found.
+GBRIDXGBP,FTSE 100 index (UK),0.0,normal,No FTSE-specific dated news found.
+JPNIDXJPY,Nikkei 225 index (Japan),0.1,normal,US tech rally spillover possible; no dated Nikkei news found.
+LIGHTCMDUSD,WTI crude oil,0.3,high,Gulf tanker attacks lifted WTI to about $81.5.
+XAUUSD,Gold,0.1,normal,"About $3,676, up on a weaker dollar; higher yields a headwind."
+MACRO,MACRO,0.0,high,"Global tightening (ECB, Fed) amid an energy shock; holiday-thin liquidity next week."

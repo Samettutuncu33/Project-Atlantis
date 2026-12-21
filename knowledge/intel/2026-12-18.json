@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-18",
+ "made_at": "2026-12-21T13:40:02+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Search capacity ran out after one query, so this run has no verified news items and no economic calendar. The one result found was a KuCoin blog post saying the ECB raised its deposit rate 25bp to 2.75% on 2026-12-17 and the BoE held at 4.00% on a 5-4 vote; it had no publication timestamp, so it is excluded from items under the dating rule. Coverage of equities, crypto, oil, gold, indices and upcoming data is missing. All instrument views are set neutral because there is no evidence, not because conditions are calm.",
+ "calendar": [],
+ "items": [],
+ "views": {
+  "EURUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved; reported ECB hike on 2026-12-17 not verifiable by timestamp"
+  },
+  "GBPUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "AUDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "USDCHF": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "USDCAD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "BTCUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "ETHUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "AAPLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "MSFTUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "NVDAUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "AMZNUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "GOOGLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "USA500IDXUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "DEUIDXEUR": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "GBRIDXGBP": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "JPNIDXJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "XAUUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No dated news retrieved"
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "high",
+   "reason": "Unverified reports of recent central-bank policy changes (ECB hike, BoE split hold); calendar not retrieved"
+  }
+ }
+}

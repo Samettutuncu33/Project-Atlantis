@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-21",
+ "made_at": "2026-12-22T03:18:41+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Search coverage was severely limited (search tool limit reached); only one verifiable item was collected. Per a Yahoo Finance recap published 2026-12-21, US equities closed sharply higher on Friday Dec 18, with the S&P 500 up 1.5% to 7,301.33 and the Nasdaq Composite up 1.9% to 24,888.18 on strength in AI-related and cybersecurity stocks and a better consumer data reading. All three major US indexes also finished the week higher, though the Nasdaq remains about 10.2% below its all-time high (correction territory) and the S&P 500 about 6.9% below. No verified information was obtained for central banks, FX, crypto, oil, gold, the individual mega-cap stocks or non-US indexes, and no economic calendar events could be verified.",
+ "calendar": [],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock Market News for Dec 21, 2026: US stocks closed sharply higher Friday led by cybersecurity and AI stocks",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html",
+   "published_at": "2026-12-21T08:32:00+00:00",
+   "tone": 0.3,
+   "relevance": "high",
+   "note": "S&P 500 +1.5% to 7,301.33 and Nasdaq Composite +1.9% to 24,888.18 on Dec 18; all indexes up for the week, but the Nasdaq remains about 10.2% below its record high (correction) and the S&P 500 about 6.9% below."
+  }
+ ],
+ "views": {
+  "USA500IDXUSD": {
+   "tone": 0.2,
+   "event_risk": "normal",
+   "reason": "Broad rally on Dec 18 (all 11 sectors up) and a weekly gain, but the index is still about 6.9% below its all-time high."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.2,
+   "event_risk": "normal",
+   "reason": "Nasdaq Composite +1.9% on AI-stock strength, but still in correction territory (about 10.2% below its high)."
+  },
+  "EURUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "GBPUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "AUDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "USDCHF": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "USDCAD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "BTCUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "ETHUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "AAPLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified company-specific news collected."
+  },
+  "MSFTUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified company-specific news collected."
+  },
+  "NVDAUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified company-specific news; the recap generally cites AI-stock strength."
+  },
+  "AMZNUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified company-specific news collected."
+  },
+  "GOOGLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified company-specific news collected."
+  },
+  "DEUIDXEUR": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "GBRIDXGBP": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "JPNIDXJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "XAUUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified news collected."
+  },
+  "MACRO": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No verified central-bank or calendar information collected."
+  }
+ }
+}

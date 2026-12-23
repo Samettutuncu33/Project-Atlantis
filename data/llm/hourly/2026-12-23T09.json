@@ -1,0 +1,16 @@
+{
+ "made_at": "2026-12-23T10:56:35+00:00",
+ "analyst": "claude-api:claude-opus-5-5",
+ "probs": {
+  "DEUIDXEUR": 0.47,
+  "GBRIDXGBP": 0.48,
+  "LIGHTCMDUSD": 0.52,
+  "NVDAUSUSD": 0.48,
+  "USA500IDXUSD": 0.51,
+  "USATECHIDXUSD": 0.5,
+  "USDJPY": 0.5,
+  "XAUUSD": 0.5,
+  "BTCUSD": 0.5,
+  "AUDUSD": 0.5
+ }
+}

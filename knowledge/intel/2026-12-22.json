@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-22",
+ "made_at": "2026-12-23T03:17:18+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "US equities closed lower on 2026-12-22 as Congress advanced tighter AI-chip export restrictions to China; semiconductors fell sharply (SOX down 5.8% midday) and Nvidia also faced an S&P credit downgrade per Babypips. WTI rose ~3.3% to about $85 after reported Gulf tanker attacks; US consumer confidence fell to 92.2 vs 103.7 expected while the 10-year yield held at 5.02%. Gold slipped toward ~$3,600 with yields above 5%. Bitcoin traded near $45,000, weak over the quarter. Next week's sourced US calendar is light: trade in goods, Conference Board confidence, and FOMC minutes; no sourced events for Dec 23-24 and no sourced news for AAPL, MSFT, AMZN, GOOGL, ETH, DAX, FTSE or Nikkei.",
+ "calendar": [
+  {
+   "when": "2026-12-28T13:30:00+00:00",
+   "event": "US Advance International Trade in Goods (Nov)",
+   "region": "US",
+   "importance": "medium",
+   "symbols": [
+    "MACRO",
+    "USA500IDXUSD"
+   ],
+   "source": "https://www.briefing.com/calendars/economic?Filter=Week3"
+  },
+  {
+   "when": "2026-12-28T00:00:00+00:00",
+   "event": "US Wholesale & Retail Inventories",
+   "region": "US",
+   "importance": "low",
+   "symbols": [
+    "MACRO"
+   ],
+   "source": "https://letterstoayounginvestor.substack.com/p/weekly-economic-calendar-december-c9e"
+  },
+  {
+   "when": "2026-12-29T00:00:00+00:00",
+   "event": "US Conference Board Consumer Confidence",
+   "region": "US",
+   "importance": "medium",
+   "symbols": [
+    "MACRO",
+    "USA500IDXUSD"
+   ],
+   "source": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027/"
+  },
+  {
+   "when": "2026-12-29T00:00:00+00:00",
+   "event": "S&P Cotality Case-Shiller Home Price Index (Oct)",
+   "region": "US",
+   "importance": "low",
+   "symbols": [
+    "MACRO"
+   ],
+   "source": "https://letterstoayounginvestor.substack.com/p/weekly-economic-calendar-december-c9e"
+  },
+  {
+   "when": "2026-12-30T00:00:00+00:00",
+   "event": "FOMC Meeting Minutes; Chicago PMI (Dec)",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "USDJPY",
+    "XAUUSD",
+    "USA500IDXUSD"
+   ],
+   "source": "https://letterstoayounginvestor.substack.com/p/weekly-economic-calendar-december-c9e"
+  },
+  {
+   "when": "2026-12-31T00:00:00+00:00",
+   "event": "China PMI data",
+   "region": "CN",
+   "importance": "medium",
+   "symbols": [
+    "AUDUSD",
+    "LIGHTCMDUSD"
+   ],
+   "source": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027/"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD",
+    "USA500IDXUSD"
+   ],
+   "headline": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+   "source": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+   "published_at": "2026-12-22T21:00:00+00:00",
+   "tone": -0.5,
+   "relevance": "high",
+   "note": "Article dated Dec 22 (post-close; time approximate). Export curbs hit chipmakers' China revenue outlook; tech-led index decline."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD",
+    "USA500IDXUSD"
+   ],
+   "headline": "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+   "published_at": "2026-12-22T21:45:00+00:00",
+   "tone": -0.4,
+   "relevance": "high",
+   "note": "Updated 1:45 PM PST per page. Chip rally faded; Nvidia led the decline."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock Market Today: December 22, 2026 - S&P 500 down 0.8% midday, Nasdaq-100 2.0%, SOX down 5.8%",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-22",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "tone": -0.4,
+   "relevance": "medium",
+   "note": "Article dated Dec 22; 00:00Z is a date-only placeholder because no publish time was available. Shows how far chip weakness spread; same page notes BTC heading for worst quarter since 2022."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD",
+    "USA500IDXUSD",
+    "MACRO",
+    "NVDAUSUSD"
+   ],
+   "headline": "Financial & Forex Market Recap: Dec. 22, 2026 - WTI jumps on Gulf tanker attacks; consumer confidence 92.2 vs 103.7 forecast; 10y at 5.02%",
+   "source": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "tone": 0.4,
+   "relevance": "high",
+   "note": "Article dated Dec 22; 00:00Z is a date-only placeholder because no publish time was available. Supply risk lifts crude (tone for oil); weak confidence plus high yields weigh on risk assets; also cites an S&P credit downgrade for Nvidia."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil Prices Today, December 22, 2026: Brent Flatlines At $90.6, WTI Edges Down 0.1% To $81.6",
+   "source": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6",
+   "published_at": "2026-12-22T04:13:00+00:00",
+   "tone": 0.0,
+   "relevance": "low",
+   "note": "Asian-session level before the later tanker-attack rally."
+  },
+  {
+   "symbols": [
+    "XAUUSD"
+   ],
+   "headline": "Gold Slides to $3,607 as 10-Year Yield Tops 5%; Silver Drops 1.4% Ahead of PCE Data",
+   "source": "https://www.usagold.com/daily-gold-price-history/",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "tone": -0.3,
+   "relevance": "high",
+   "note": "Entry dated Dec 22; 00:00Z is a date-only placeholder because no publish time was available. Yields above 5% weigh on gold; PCE data pending."
+  },
+  {
+   "symbols": [
+    "XAUUSD"
+   ],
+   "headline": "Current price of gold: December 22, 2026 - $3,598 per ounce",
+   "source": "https://fortune.com/article/current-price-of-gold-12-22-2026/",
+   "published_at": "2026-12-22T16:20:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "$29 lower day on day; about $846 below a year ago."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Bitcoin Price Today, 22 Dec 2026: BTC Dips Below $45K, Then Bounces",
+   "source": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026",
+   "published_at": "2026-12-22T08:46:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "Overnight low $44,547; ETF flows mentioned in headline."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Current price of Bitcoin for Dec. 22, 2026: $45,347.89",
+   "source": "https://fortune.com/article/price-of-bitcoin-12-22-2026/",
+   "published_at": "2026-12-22T12:30:00+00:00",
+   "tone": 0.0,
+   "relevance": "low",
+   "note": "Small daily gain; about $43,230 lower than a year ago."
+  }
+ ],
+ "views": {
+  "NVDAUSUSD": {
+   "tone": -0.5,
+   "event_risk": "high",
+   "reason": "China export-curb legislation and reported S&P credit downgrade."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.4,
+   "event_risk": "high",
+   "reason": "Semiconductor-led sell-off on chip export restrictions."
+  },
+  "USA500IDXUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "Modest decline; weak consumer confidence, 10y at 5.02%; FOMC minutes Dec 30."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.4,
+   "event_risk": "high",
+   "reason": "Gulf tanker attacks lifted WTI ~3.3%; no sourced OPEC or inventory news."
+  },
+  "XAUUSD": {
+   "tone": -0.3,
+   "event_risk": "normal",
+   "reason": "10y yield above 5% pressuring gold; PCE data pending."
+  },
+  "BTCUSD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Range near $45k; reported as heading for worst quarter since 2022."
+  },
+  "ETHUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No sourced news."
+  },
+  "AAPLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No sourced company news; broad tech weakness."
+  },
+  "MSFTUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No sourced company news."
+  },
+  "AMZNUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No sourced company news."
+  },
+  "GOOGLUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No sourced company news."
+  },
+  "EURUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "DXY roughly flat; ECB hike on Dec 17 is older than 72h."
+  },
+  "USDJPY": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "No sourced BoJ or yen news within window."
+  },
+  "MACRO": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Consumer confidence miss; high yields; holiday-thin calendar."
+  }
+ }
+}

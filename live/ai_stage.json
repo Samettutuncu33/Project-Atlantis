@@ -1,14 +1,14 @@
 {
  "news": {
-  "started_at": "2026-12-24T10:52:04+00:00",
-  "finished_at": "2026-12-24T10:52:08+00:00",
+  "started_at": "2026-12-24T22:44:59+00:00",
+  "finished_at": "2026-12-24T22:45:03+00:00",
   "status": "idle",
   "detail": "brief for 2026-12-23 already written"
  },
  "analyst": {
-  "started_at": "2026-12-24T10:52:12+00:00",
-  "finished_at": "2026-12-24T10:54:42+00:00",
+  "started_at": "2026-12-24T22:45:06+00:00",
+  "finished_at": "2026-12-24T22:48:47+00:00",
   "status": "done",
-  "detail": "19 forecasts for 2026-12-24T09 ($0.03)"
+  "detail": "8 forecasts for 2026-12-24T21 ($0.02)"
  }
 }

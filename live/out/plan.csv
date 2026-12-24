@@ -35,21 +35,14 @@ E,USDCAD,0.5448,P(up 5d) 54%,0.0,none,,edge $0.50 <= cost $2.23
 E,USDCHF,0.5452,P(up 5d) 55%,0.0,none,,edge $0.73 <= cost $2.25
 E,USDJPY,0.5438,P(up 5d) 54%,0.0,none,,edge $0.48 <= cost $2.23
 E,XAUUSD,0.5434,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-F,AUDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.16
-F,BTCUSD,0.5072,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,DEUIDXEUR,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.34
-F,EURUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.07
-F,GBPUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.07
-F,GBRIDXGBP,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,JPNIDXJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $0.04
-F,LIGHTCMDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $0.10
-F,USA500IDXUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.03 <= cost $0.07
-F,USATECHIDXUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,USDCAD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.07
-F,USDCHF,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.12
-F,USDJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.08
-F,XAUUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,AUDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.17
+F,BTCUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.25
+F,EURUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.50
+F,GBPUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.70
+F,USDCAD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.21
+F,USDCHF,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.92
+F,USDJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $4.04
 G,AUDUSD,0.4942,P(up 5d) 49%,0.0,none,,Kelly size below half the minimum ticket
 G,BTCUSD,0.4599,P(up 5d) 46%,0.0,none,,Kelly size below half the minimum ticket
 G,DEUIDXEUR,0.5,P(up 5d) 50%,0.0,none,,no edge

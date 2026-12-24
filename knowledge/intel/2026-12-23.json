@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-23",
+ "made_at": "2026-12-24T03:13:15+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "US stocks closed lower on Tuesday 22 Dec. The Nasdaq Composite fell 1.1% to 24,745.98 and is in correction territory (10.7% below its high); the S&P 500 fell 0.4% to 7,318.07. The drop was led by AI chip stocks after the US Congress approved the Chips Export Restriction Bill, and an unspecified weak economic data reading also hurt sentiment. Coverage is incomplete: only one usable search came back, so FX/central banks, crypto, oil, gold, non-US indexes and the economic calendar were not verified and are left out.",
+ "calendar": [],
+ "items": [
+  {
+   "symbols": [
+    "USATECHIDXUSD",
+    "USA500IDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Stock Market News for Dec 23, 2026: Nasdaq falls 1.1% into correction as AI chip stocks slide after Congress approves Chips Export Restriction Bill",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-23-105500626.html",
+   "published_at": "2026-12-23T10:55:00+00:00",
+   "tone": -0.4,
+   "relevance": "high",
+   "note": "Export restrictions are a direct headwind for AI chip makers; Nasdaq is 10.7% below its high and the S&P 500 is 6.7% below its high. A weak macro data reading (not named in the article) added pressure."
+  },
+  {
+   "symbols": [
+    "MACRO"
+   ],
+   "headline": "Weak reading of key US economic data dented investor sentiment on Dec 22 (per the same report)",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-23-105500626.html",
+   "published_at": "2026-12-23T10:55:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "The article does not name the data release; impact on USD and rates is unclear."
+  }
+ ],
+ "views": {
+  "USATECHIDXUSD": {
+   "tone": -0.4,
+   "event_risk": "high",
+   "reason": "In correction (-10.7% from high) after the chip export restriction bill hit AI semiconductor stocks."
+  },
+  "USA500IDXUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "Fell 0.4% on AI chip weakness and weak data; 6.7% below its all-time high."
+  },
+  "NVDAUSUSD": {
+   "tone": -0.4,
+   "event_risk": "high",
+   "reason": "AI chip stocks fell after Congress approved the Chips Export Restriction Bill; company-specific details not verified."
+  }
+ }
+}

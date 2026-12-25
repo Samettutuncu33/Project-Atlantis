@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-25T10:26:26+00:00",
+ "run_utc": "2026-12-25T22:18:23+00:00",
  "live_start": "2026-11-09",
  "last_completed_bar": "2026-12-24",
  "live_started": true,
@@ -9,7 +9,7 @@
   "USDJPY",
   "AUDUSD"
  ],
- "files_used": 1987,
+ "files_used": 2227,
  "trading_mode": "RUNNING",
  "control_since": "2026-11-13T14:30:47.682000+00:00",
  "label": "SIMULATED executions on Dukascopy (non-Saxo) market data"

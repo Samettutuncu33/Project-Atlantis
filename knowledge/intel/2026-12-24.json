@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-24",
+ "made_at": "2026-12-25T10:24:31+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Coverage is very limited: search capacity ran out after one usable query. A Zacks market recap dated 2026-12-24 reports US stocks closed higher on Wednesday as the US-China trade truce was extended, with all three major indexes up. NVIDIA rose 4.4% and Broadcom 2.8% on the news. US markets close early on Christmas Eve and are shut on Christmas Day, so liquidity is thin. No verified data was found for central banks, FX, crypto, commodities, non-US indexes or the economic calendar.",
+ "calendar": [],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Stock Market News for Dec 24, 2026: US stocks close higher after extension of US-China trade truce; NVIDIA +4.4%",
+   "source": "https://www.metatrader.com/en/news/zacks/5472467-stock-market-news-for-dec-24-2026",
+   "published_at": "2026-12-24T00:00:00+00:00",
+   "tone": 0.3,
+   "relevance": "high",
+   "note": "Publication date is from the article title; exact time is unknown, so 00:00Z is a placeholder. A trade-truce extension reduces tariff risk for chip stocks. Holiday-thinned trading."
+  }
+ ],
+ "views": {
+  "NVDAUSUSD": {
+   "tone": 0.3,
+   "event_risk": "normal",
+   "reason": "Rose 4.4% on the US-China trade truce extension (one source)."
+  },
+  "USA500IDXUSD": {
+   "tone": 0.2,
+   "event_risk": "normal",
+   "reason": "Closed higher on the trade truce extension; holiday-shortened week."
+  },
+  "USATECHIDXUSD": {
+   "tone": 0.2,
+   "event_risk": "normal",
+   "reason": "Chip stocks led gains after the trade truce extension."
+  }
+ }
+}

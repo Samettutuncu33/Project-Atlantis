@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "predictors": [
   "no_view",
   "rule_trend",
@@ -10,16 +10,16 @@
   "llm_analyst"
  ],
  "eta": {
-  "fx_spot": 0.02175114065692406,
-  "crypto_fx": 0.037248600199138115,
+  "fx_spot": 0.021731336281828967,
+  "crypto_fx": 0.03720882592169806,
   "index_cfd": 0.024378415427401236,
   "commodity_cfd": 0.05443806560973325,
   "metal_cfd": 0.05443806560973325,
   "stock_cfd": 0.046056182910162315
  },
  "rounds": {
-  "fx_spot": 32904,
-  "crypto_fx": 11220,
+  "fx_spot": 32964,
+  "crypto_fx": 11244,
   "index_cfd": 26194,
   "commodity_cfd": 5253,
   "metal_cfd": 5253,
@@ -27,22 +27,22 @@
  },
  "cum_loss": {
   "fx_spot": {
-   "llm_analyst": 8229.363373898417,
-   "no_view": 8226.0,
-   "rule_trend": 8492.599999996435,
-   "rule_breakout": 8364.57274306419,
-   "rule_reversal": 8332.726026264321,
-   "ml_logistic": 8308.377595872778,
-   "ml_lightgbm": 8321.857347607849
+   "llm_analyst": 8244.304522606462,
+   "no_view": 8241.0,
+   "rule_trend": 8507.999999996448,
+   "rule_breakout": 8380.413281847485,
+   "rule_reversal": 8347.085309256125,
+   "ml_logistic": 8323.185139005374,
+   "ml_lightgbm": 8336.667499485548
   },
   "crypto_fx": {
-   "llm_analyst": 2799.0534342046467,
-   "no_view": 2805.0,
-   "rule_trend": 2916.179999999906,
-   "rule_breakout": 2876.555397936396,
-   "rule_reversal": 2813.079375298505,
-   "ml_logistic": 2928.20370726361,
-   "ml_lightgbm": 2829.3860841112037
+   "llm_analyst": 2805.219060087196,
+   "no_view": 2811.0,
+   "rule_trend": 2920.0199999999027,
+   "rule_breakout": 2881.441747444995,
+   "rule_reversal": 2819.3049138062047,
+   "ml_logistic": 2934.1093549573093,
+   "ml_lightgbm": 2835.9231712684036
   },
   "index_cfd": {
    "llm_analyst": 6544.393466026453,
@@ -83,22 +83,22 @@
  },
  "counts": {
   "fx_spot": {
-   "no_view": 32904,
-   "rule_trend": 32904,
-   "rule_breakout": 32904,
-   "rule_reversal": 32904,
-   "ml_logistic": 32904,
-   "ml_lightgbm": 32904,
-   "llm_analyst": 332
+   "no_view": 32964,
+   "rule_trend": 32964,
+   "rule_breakout": 32964,
+   "rule_reversal": 32964,
+   "ml_logistic": 32964,
+   "ml_lightgbm": 32964,
+   "llm_analyst": 338
   },
   "crypto_fx": {
-   "no_view": 11220,
-   "rule_trend": 11220,
-   "rule_breakout": 11220,
-   "rule_reversal": 11220,
-   "ml_logistic": 11220,
-   "ml_lightgbm": 11220,
-   "llm_analyst": 121
+   "no_view": 11244,
+   "rule_trend": 11244,
+   "rule_breakout": 11244,
+   "rule_reversal": 11244,
+   "ml_logistic": 11244,
+   "ml_lightgbm": 11244,
+   "llm_analyst": 123
   },
   "index_cfd": {
    "no_view": 26194,
@@ -139,19 +139,19 @@
  },
  "hits": {
   "fx_spot": {
-   "rule_trend": 16762,
-   "rule_breakout": 16358,
-   "rule_reversal": 16461,
-   "ml_logistic": 16671,
-   "ml_lightgbm": 16498,
+   "rule_trend": 16793,
+   "rule_breakout": 16385,
+   "rule_reversal": 16500,
+   "ml_logistic": 16708,
+   "ml_lightgbm": 16535,
    "llm_analyst": 94
   },
   "crypto_fx": {
-   "rule_trend": 5614,
-   "rule_breakout": 5310,
-   "rule_reversal": 5850,
-   "ml_logistic": 5813,
-   "ml_lightgbm": 5796,
+   "rule_trend": 5638,
+   "rule_breakout": 5334,
+   "rule_reversal": 5859,
+   "ml_logistic": 5830,
+   "ml_lightgbm": 5801,
    "llm_analyst": 38
   },
   "index_cfd": {
@@ -189,20 +189,20 @@
  },
  "directional": {
   "fx_spot": {
-   "rule_trend": 32900,
-   "rule_breakout": 32898,
-   "rule_reversal": 32847,
-   "ml_logistic": 32900,
-   "ml_lightgbm": 32900,
-   "llm_analyst": 222
+   "rule_trend": 32960,
+   "rule_breakout": 32958,
+   "rule_reversal": 32907,
+   "ml_logistic": 32960,
+   "ml_lightgbm": 32960,
+   "llm_analyst": 223
   },
   "crypto_fx": {
-   "rule_trend": 11218,
-   "rule_breakout": 11219,
-   "rule_reversal": 11206,
-   "ml_logistic": 11220,
-   "ml_lightgbm": 11219,
-   "llm_analyst": 83
+   "rule_trend": 11242,
+   "rule_breakout": 11243,
+   "rule_reversal": 11230,
+   "ml_logistic": 11244,
+   "ml_lightgbm": 11243,
+   "llm_analyst": 85
   },
   "index_cfd": {
    "rule_trend": 26194,
@@ -239,22 +239,22 @@
  },
  "weights": {
   "fx_spot": {
-   "no_view": 0.42182080713379844,
-   "rule_trend": 0.0012785498386959104,
-   "rule_breakout": 0.020706866714610958,
-   "rule_reversal": 0.04139531818763847,
-   "ml_logistic": 0.07030014921798713,
-   "ml_lightgbm": 0.05243498102413243,
-   "llm_analyst": 0.3920633278831366
+   "no_view": 0.42114674012450254,
+   "rule_trend": 0.0012721578296649722,
+   "rule_breakout": 0.020355362981352654,
+   "rule_reversal": 0.041997319478677485,
+   "ml_logistic": 0.07059705510408142,
+   "ml_lightgbm": 0.05266750814958306,
+   "llm_analyst": 0.3919638563321378
   },
   "crypto_fx": {
-   "no_view": 0.2867880006077506,
-   "rule_trend": 0.004560553048912531,
-   "rule_breakout": 0.01995350583833972,
-   "rule_reversal": 0.21225700933680489,
-   "ml_logistic": 0.0029141484029535022,
-   "ml_lightgbm": 0.11563003854450782,
-   "llm_analyst": 0.357896744220731
+   "no_view": 0.2881814552149932,
+   "rule_trend": 0.004988244940597303,
+   "rule_breakout": 0.020958318170256958,
+   "rule_reversal": 0.21157387799956773,
+   "ml_logistic": 0.0029530418557199367,
+   "ml_lightgbm": 0.11400341378437734,
+   "llm_analyst": 0.3573416480344876
   },
   "index_cfd": {
    "no_view": 0.3900992684872541,
@@ -294,21 +294,21 @@
   }
  },
  "lessons": [
-  "FX \u00b7 llm_analyst: 94/222 directional calls correct (42%), Brier 0.2501, weight 39%",
-  "FX \u00b7 ml_lightgbm: 16498/32900 directional calls correct (50%), Brier 0.2529, weight 5%",
-  "FX \u00b7 ml_logistic: 16671/32900 directional calls correct (51%), Brier 0.2525, weight 7%",
+  "FX \u00b7 llm_analyst: 94/223 directional calls correct (42%), Brier 0.2501, weight 39%",
+  "FX \u00b7 ml_lightgbm: 16535/32960 directional calls correct (50%), Brier 0.2529, weight 5%",
+  "FX \u00b7 ml_logistic: 16708/32960 directional calls correct (51%), Brier 0.2525, weight 7%",
   "FX \u00b7 no_view: 0/0 directional calls correct (n/a), Brier 0.2500, weight 42%",
-  "FX \u00b7 rule_breakout: 16358/32898 directional calls correct (50%), Brier 0.2542, weight 2%",
-  "FX \u00b7 rule_reversal: 16461/32847 directional calls correct (50%), Brier 0.2532, weight 4%",
-  "FX \u00b7 rule_trend: 16762/32900 directional calls correct (51%), Brier 0.2581, weight 0%",
+  "FX \u00b7 rule_breakout: 16385/32958 directional calls correct (50%), Brier 0.2542, weight 2%",
+  "FX \u00b7 rule_reversal: 16500/32907 directional calls correct (50%), Brier 0.2532, weight 4%",
+  "FX \u00b7 rule_trend: 16793/32960 directional calls correct (51%), Brier 0.2581, weight 0%",
   "FX: currently trusts no_view most (42%).",
-  "Crypto \u00b7 llm_analyst: 38/83 directional calls correct (46%), Brier 0.2495, weight 36%",
-  "Crypto \u00b7 ml_lightgbm: 5796/11219 directional calls correct (52%), Brier 0.2522, weight 12%",
-  "Crypto \u00b7 ml_logistic: 5813/11220 directional calls correct (52%), Brier 0.2610, weight 0%",
+  "Crypto \u00b7 llm_analyst: 38/85 directional calls correct (45%), Brier 0.2495, weight 36%",
+  "Crypto \u00b7 ml_lightgbm: 5801/11243 directional calls correct (52%), Brier 0.2522, weight 11%",
+  "Crypto \u00b7 ml_logistic: 5830/11244 directional calls correct (52%), Brier 0.2609, weight 0%",
   "Crypto \u00b7 no_view: 0/0 directional calls correct (n/a), Brier 0.2500, weight 29%",
-  "Crypto \u00b7 rule_breakout: 5310/11219 directional calls correct (47%), Brier 0.2564, weight 2%",
-  "Crypto \u00b7 rule_reversal: 5850/11206 directional calls correct (52%), Brier 0.2507, weight 21%",
-  "Crypto \u00b7 rule_trend: 5614/11218 directional calls correct (50%), Brier 0.2599, weight 0%",
+  "Crypto \u00b7 rule_breakout: 5334/11243 directional calls correct (47%), Brier 0.2563, weight 2%",
+  "Crypto \u00b7 rule_reversal: 5859/11230 directional calls correct (52%), Brier 0.2507, weight 21%",
+  "Crypto \u00b7 rule_trend: 5638/11242 directional calls correct (50%), Brier 0.2597, weight 0%",
   "Crypto: currently trusts llm_analyst most (36%).",
   "Indices \u00b7 llm_analyst: 72/165 directional calls correct (44%), Brier 0.2498, weight 43%",
   "Indices \u00b7 ml_lightgbm: 13196/26191 directional calls correct (50%), Brier 0.2531, weight 5%",

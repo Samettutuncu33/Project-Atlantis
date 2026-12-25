@@ -1,4 +1,4 @@
 symbol,name,tone,event_risk,reason
-USATECHIDXUSD,Nasdaq 100 index,-0.4,high,In correction (-10.7% from high) after the chip export restriction bill hit AI semiconductor stocks.
-USA500IDXUSD,S&P 500 index,-0.2,normal,Fell 0.4% on AI chip weakness and weak data; 6.7% below its all-time high.
-NVDAUSUSD,NVIDIA,-0.4,high,AI chip stocks fell after Congress approved the Chips Export Restriction Bill; company-specific details not verified.
+NVDAUSUSD,NVIDIA,0.3,normal,Rose 4.4% on the US-China trade truce extension (one source).
+USA500IDXUSD,S&P 500 index,0.2,normal,Closed higher on the trade truce extension; holiday-shortened week.
+USATECHIDXUSD,Nasdaq 100 index,0.2,normal,Chip stocks led gains after the trade truce extension.

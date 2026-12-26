@@ -1,4 +1,5 @@
 symbol,name,tone,event_risk,reason
-NVDAUSUSD,NVIDIA,0.3,normal,Rose 4.4% on the US-China trade truce extension (one source).
+NVDAUSUSD,NVIDIA,0.3,normal,Rose 4.4% on the U.S.-China trade truce extension.
 USA500IDXUSD,S&P 500 index,0.2,normal,Closed higher on the trade truce extension; holiday-shortened week.
-USATECHIDXUSD,Nasdaq 100 index,0.2,normal,Chip stocks led gains after the trade truce extension.
+USATECHIDXUSD,Nasdaq 100 index,0.2,normal,Chip strength after the trade truce extension.
+MACRO,MACRO,0.0,normal,No calendar or central-bank data could be retrieved in this run.

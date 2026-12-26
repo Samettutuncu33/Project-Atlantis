@@ -1,0 +1,14 @@
+{
+ "made_at": "2026-12-26T02:42:33+00:00",
+ "analyst": "claude-api:claude-opus-5-5",
+ "probs": {
+  "EURUSD": 0.51,
+  "GBPUSD": 0.51,
+  "AUDUSD": 0.505,
+  "USDJPY": 0.48,
+  "USDCHF": 0.5,
+  "USDCAD": 0.5,
+  "BTCUSD": 0.5,
+  "ETHUSD": 0.5
+ }
+}

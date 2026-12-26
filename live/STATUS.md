@@ -1,14 +1,14 @@
 # Atlantis status (SIMULATION ONLY)
 
-Last run: 2026-12-25T22:18:23+00:00 · last bar: 2026-12-24 · mode: **RUNNING** · Claude API spend this month: **$6.83**
+Last run: 2026-12-26T02:42:34+00:00 · last bar: 2026-12-25 · mode: **RUNNING** · Claude API spend this month: **$7.08**
 
 | Account | Strategy | Equity $ | Return % | Fills | Open positions | Max drawdown % |
 |---|---|---|---|---|---|---|
 | A | Trend 12m · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
-| B | Trend 12m · min ticket | 217.25 | +8.62 | 6 | 4 | -21.5 |
+| B | Trend 12m · min ticket | 217.16 | +8.58 | 6 | 4 | -21.5 |
 | C | Breakout 55/20 · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
-| D | Breakout 55/20 · min ticket | 315.83 | +57.91 | 6 | 4 | -8.7 |
-| E | Atlantis Adaptive · multi-asset, self-learning | 193.38 | -3.31 | 3 | 2 | -10.3 |
+| D | Breakout 55/20 · min ticket | 315.73 | +57.87 | 6 | 4 | -8.7 |
+| E | Atlantis Adaptive · multi-asset, self-learning | 193.37 | -3.31 | 3 | 2 | -10.3 |
 | F | Atlantis Intraday · hourly, news + daily/weekly context | 201.64 | +0.82 | 57 | 0 | -7.8 |
 | G | Atlantis AI team · research agents decide, Atlantis approves | 193.62 | -3.19 | 4 | 0 | -4.6 |
 
@@ -45,20 +45,24 @@ Last run: 2026-12-25T22:18:23+00:00 · last bar: 2026-12-24 · mode: **RUNNING**
 ## Checks
 
 - **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-- **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-- **WARN** data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-- **WARN** data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-- **WARN** data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-- **WARN** data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-- **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
 - **WARN** data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
 - **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+- **WARN** data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+- **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+- **WARN** data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median

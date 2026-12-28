@@ -1,33 +1,33 @@
 at,agent,level,msg
-2026-12-28T06:06:32+00:00,learning,info,"Account E: 49,063 predictions scored so far, recent hit rate 44%"
-2026-12-28T06:06:32+00:00,learning,info,"Account F: 88,341 predictions scored so far, recent hit rate 47%"
-2026-12-28T06:06:32+00:00,learning,info,"Account G: 1,319 predictions scored so far, recent hit rate 47%"
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2026-12-28T06:06:32+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2026-12-28T06:06:32+00:00,checks,error,Run finished: 79 of 103 checks passed
-2026-12-28T06:06:31+00:00,analyst,info,"AI analyst (hourly, account F): 11 predictions for hour 2026-12-28T05 · track record: 887 predictions scored, hit rate 47%"
+2026-12-28T16:30:51+00:00,learning,info,"Account E: 49,063 predictions scored so far, recent hit rate 44%"
+2026-12-28T16:30:51+00:00,learning,info,"Account F: 88,482 predictions scored so far, recent hit rate 47%"
+2026-12-28T16:30:51+00:00,learning,info,"Account G: 1,319 predictions scored so far, recent hit rate 47%"
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2026-12-28T16:30:51+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2026-12-28T16:30:51+00:00,checks,error,Run finished: 79 of 103 checks passed
+2026-12-28T16:30:49+00:00,analyst,info,"AI analyst (hourly, account F): 20 predictions for hour 2026-12-28T15 · track record: 898 predictions scored, hit rate 48%"
 2026-12-26T02:42:33+00:00,analyst,info,"AI analyst (daily, account E): 8 predictions for bar 2026-12-25 · track record: 445 predictions scored, hit rate 52%"
 2026-12-26T02:40:52+00:00,news,info,"News brief for 2026-12-25: 1 dated, sourced items kept of 1"
 2026-12-21T00:00:00+00:00,broker,info,"Account E bought 0.1 Nikkei 225 index (Japan) at 61,392.5 (simulated)"

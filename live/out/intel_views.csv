@@ -1,5 +1,9 @@
 symbol,name,tone,event_risk,reason
-NVDAUSUSD,NVIDIA,0.3,normal,Rose 4.4% on the U.S.-China trade truce extension.
-USA500IDXUSD,S&P 500 index,0.2,normal,Closed higher on the trade truce extension; holiday-shortened week.
-USATECHIDXUSD,Nasdaq 100 index,0.2,normal,Chip strength after the trade truce extension.
-MACRO,MACRO,0.0,normal,No calendar or central-bank data could be retrieved in this run.
+USA500IDXUSD,S&P 500 index,-0.1,normal,Slight dip on Cuba strike and chip-curb news; thin holiday trading; FOMC minutes Dec 30.
+USATECHIDXUSD,Nasdaq 100 index,-0.2,normal,Chip export-control bill weighing on semiconductors.
+NVDAUSUSD,NVIDIA,-0.3,normal,China-focused chip control bill to become law.
+EURUSD,Euro / US dollar,-0.1,high,Dollar rose 0.27% on risk caution; FOMC minutes may refresh January hike pricing.
+USDJPY,US dollar / Japanese yen,0.1,high,Dollar firmer; FOMC minutes Dec 30.
+XAUUSD,Gold,-0.2,high,Fell 1.18% on Dec 28 with dollar strength; about 34% below its January record.
+BTCUSD,Bitcoin,-0.2,normal,About 3.5% daily decline; downtrend over the year.
+LIGHTCMDUSD,WTI crude oil,-0.15,normal,Down 1.43% on Dec 28; no fresh OPEC or inventory catalyst found.

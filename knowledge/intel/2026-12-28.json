@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-28",
+ "made_at": "2026-12-29T00:52:29+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "US indices finished Dec 28 slightly lower (S&P 500 -0.16%, Nasdaq Composite -0.38%) on a thin holiday session after a US strike on Cuba and President Trump's decision to let a China-focused chip export-control bill become law without his signature; chip stocks led losses. The dollar rose about 0.27% and gold fell about 1.18%. Bitcoin traded near $48.2k, about 3.5% lower day over day, and crude oil fell 1.43% to about $79.78. The Fed, ECB and BoJ each hiked 25 bp in December while the BoE held, and the FOMC minutes on Dec 30 are the week's main scheduled event. Searches found no 72-hour news on central banks, oil inventories or OPEC, Ether, the DAX, FTSE or Nikkei, or company-specific news for the five mega-cap stocks.",
+ "calendar": [
+  {
+   "when": "2026-12-29T14:00:00+00:00",
+   "event": "US S&P Case-Shiller Home Price Indices",
+   "region": "US",
+   "importance": "low",
+   "symbols": [
+    "USA500IDXUSD"
+   ],
+   "source": "https://www.thetrading.tools/economic-calendar"
+  },
+  {
+   "when": "2026-12-30T19:00:00+00:00",
+   "event": "FOMC minutes (Dec 8-9 meeting)",
+   "region": "US",
+   "importance": "high",
+   "symbols": [
+    "MACRO",
+    "EURUSD",
+    "USDJPY",
+    "XAUUSD",
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+  },
+  {
+   "when": "2026-12-31T13:30:00+00:00",
+   "event": "US weekly initial jobless claims",
+   "region": "US",
+   "importance": "medium",
+   "symbols": [
+    "MACRO",
+    "EURUSD"
+   ],
+   "source": "https://www.thetrading.tools/economic-calendar"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "NVDAUSUSD"
+   ],
+   "headline": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "published_at": "2026-12-28T21:05:00+00:00",
+   "tone": -0.2,
+   "relevance": "high",
+   "note": "Chip stocks pared losses but still weighed on indexes because of worries about export controls."
+  },
+  {
+   "symbols": [
+    "NVDAUSUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Trump says he will not sign the China-focused chip control bill but will let it move forward",
+   "source": "https://stocksandnews.com/market-update/2026/12/28/mon-dec-28-2026/",
+   "published_at": "2026-12-28T00:00:00+00:00",
+   "tone": -0.3,
+   "relevance": "high",
+   "note": "Stricter chip export curbs are a headwind for AI chip makers; the source also says there is no market-moving data this week."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "source": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
+   "published_at": "2026-12-28T00:00:00+00:00",
+   "tone": -0.15,
+   "relevance": "medium",
+   "note": "Closing levels: S&P 500 7,419 (-0.16%), Nasdaq Composite 25,091 (-0.38%)."
+  },
+  {
+   "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD"
+   ],
+   "headline": "Financial & Forex Market Recap: Dec. 28, 2026 - dollar +0.27%, gold -1.18%, S&P 500 about flat",
+   "source": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-28",
+   "published_at": "2026-12-28T00:00:00+00:00",
+   "tone": -0.2,
+   "relevance": "high",
+   "note": "Risk caution supported the dollar on a thin holiday Monday; gold fell despite the geopolitical news."
+  },
+  {
+   "symbols": [
+    "BTCUSD"
+   ],
+   "headline": "Current price of Bitcoin for Dec. 28, 2026: $48,232.12, down $1,743.50 from the previous day",
+   "source": "https://fortune.com/article/price-of-bitcoin-12-28-2026/",
+   "published_at": "2026-12-28T11:45:00+00:00",
+   "tone": -0.2,
+   "relevance": "medium",
+   "note": "Bitcoin is down about 3.5% day over day and down about 44% year to date."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Crude Oil fell to 79.78 USD/Bbl on December 28, 2026, down 1.43%",
+   "source": "https://tradingeconomics.com/commodity/crude-oil",
+   "published_at": "2026-12-28T00:00:00+00:00",
+   "tone": -0.15,
+   "relevance": "medium",
+   "note": "Crude is down about 3% over the past month; no OPEC or inventory news was found in the window."
+  }
+ ],
+ "views": {
+  "USA500IDXUSD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Slight dip on Cuba strike and chip-curb news; thin holiday trading; FOMC minutes Dec 30."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "Chip export-control bill weighing on semiconductors."
+  },
+  "NVDAUSUSD": {
+   "tone": -0.3,
+   "event_risk": "normal",
+   "reason": "China-focused chip control bill to become law."
+  },
+  "EURUSD": {
+   "tone": -0.1,
+   "event_risk": "high",
+   "reason": "Dollar rose 0.27% on risk caution; FOMC minutes may refresh January hike pricing."
+  },
+  "USDJPY": {
+   "tone": 0.1,
+   "event_risk": "high",
+   "reason": "Dollar firmer; FOMC minutes Dec 30."
+  },
+  "XAUUSD": {
+   "tone": -0.2,
+   "event_risk": "high",
+   "reason": "Fell 1.18% on Dec 28 with dollar strength; about 34% below its January record."
+  },
+  "BTCUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "About 3.5% daily decline; downtrend over the year."
+  },
+  "LIGHTCMDUSD": {
+   "tone": -0.15,
+   "event_risk": "normal",
+   "reason": "Down 1.43% on Dec 28; no fresh OPEC or inventory catalyst found."
+  }
+ }
+}

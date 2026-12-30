@@ -1,10 +1,10 @@
 stage,started_at,finished_at,status,detail
-controls,2026-12-30T18:08:39+00:00,2026-12-30T18:08:40+00:00,done,trading running
-market,2026-12-30T18:08:40+00:00,2026-12-30T18:09:58+00:00,done,"333 price files, last daily bar 2026-12-29"
-news,2026-12-30T17:56:21+00:00,2026-12-30T17:56:27+00:00,idle,brief for 2026-12-29 already written
-analyst,2026-12-30T17:56:33+00:00,2026-12-30T18:08:38+00:00,done,12 forecasts for 2026-12-30T16 ($0.03)
-simulation,2026-12-30T18:09:58+00:00,2026-12-30T18:18:26+00:00,done,0 new predictions (E); stored ledger kept predictions (F); 0 new predictions (G)
-gate,2026-12-30T18:09:58+00:00,2026-12-30T18:18:26+00:00,done,0 orders rejected since the live start
-broker,2026-12-30T18:09:58+00:00,2026-12-30T18:18:26+00:00,done,"0 new fills this run, 76 in total"
-checks,2026-12-30T18:18:26+00:00,2026-12-30T18:18:26+00:00,error,78 of 103 passed; failed: data:spread_outlier
-commit,2026-12-30T18:18:26+00:00,2026-12-30T18:18:26+00:00,done,results saved to the GitHub repository
+controls,2026-12-30T23:32:34+00:00,2026-12-30T23:32:34+00:00,done,trading running
+market,2026-12-30T23:32:34+00:00,2026-12-30T23:32:53+00:00,done,"333 price files, last daily bar 2026-12-29"
+news,2026-12-30T23:30:02+00:00,2026-12-30T23:30:08+00:00,idle,brief for 2026-12-29 already written
+analyst,2026-12-30T23:30:13+00:00,2026-12-30T23:32:32+00:00,done,8 forecasts for 2026-12-30T22 ($0.03)
+simulation,2026-12-30T23:32:53+00:00,2026-12-30T23:42:09+00:00,done,0 new predictions (E); stored ledger kept predictions (F); 0 new predictions (G)
+gate,2026-12-30T23:32:53+00:00,2026-12-30T23:42:09+00:00,done,0 orders rejected since the live start
+broker,2026-12-30T23:32:53+00:00,2026-12-30T23:42:09+00:00,done,"0 new fills this run, 76 in total"
+checks,2026-12-30T23:42:09+00:00,2026-12-30T23:42:09+00:00,error,78 of 103 passed; failed: data:spread_outlier
+commit,2026-12-30T23:42:09+00:00,2026-12-30T23:42:09+00:00,done,results saved to the GitHub repository

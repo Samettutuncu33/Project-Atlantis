@@ -35,26 +35,14 @@ E,USDCAD,0.5421,P(up 5d) 54%,0.0,none,,edge $0.46 <= cost $2.24
 E,USDCHF,0.5426,P(up 5d) 54%,0.0,none,,edge $0.67 <= cost $2.25
 E,USDJPY,0.5402,P(up 5d) 54%,0.0,none,,edge $0.39 <= cost $2.23
 E,XAUUSD,0.5442,P(up 5d) 54%,0.0,none,,Kelly size below half the minimum ticket
-F,AAPLUSUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.06
-F,AMZNUSUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.04
-F,AUDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.08
+F,AUDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.28
 F,BTCUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,DEUIDXEUR,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.29
-F,EURUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.06
-F,GBPUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.07
-F,GBRIDXGBP,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $0.22
-F,GOOGLUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,JPNIDXJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $0.02
-F,LIGHTCMDUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $0.10
-F,MSFTUSUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,NVDAUSUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.03
-F,USA500IDXUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $0.06
-F,USATECHIDXUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
-F,USDCAD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.12
-F,USDCHF,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.07
-F,USDJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.03
-F,XAUUSD,0.5073,P(up 5d) 51%,0.0,none,,Kelly size below half the minimum ticket
+F,ETHUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.01 <= cost $2.25
+F,EURUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.26
+F,GBPUSD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.56
+F,USDCAD,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.55
+F,USDCHF,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.96
+F,USDJPY,0.5073,P(up 5d) 51%,0.0,none,,edge $0.02 <= cost $2.30
 G,AUDUSD,0.4942,P(up 5d) 49%,0.0,none,,Kelly size below half the minimum ticket
 G,BTCUSD,0.4599,P(up 5d) 46%,0.0,none,,Kelly size below half the minimum ticket
 G,DEUIDXEUR,0.5,P(up 5d) 50%,0.0,none,,no edge

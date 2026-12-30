@@ -1,4 +1,2 @@
 when,event,region,importance,symbols,source
-2026-12-29T14:00:00+00:00,US S&P Case-Shiller Home Price Indices,US,low,USA500IDXUSD,https://www.thetrading.tools/economic-calendar
-2026-12-30T19:00:00+00:00,FOMC minutes (Dec 8-9 meeting),US,high,"MACRO, EURUSD, USDJPY, XAUUSD, USA500IDXUSD, USATECHIDXUSD",https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/
-2026-12-31T13:30:00+00:00,US weekly initial jobless claims,US,medium,"MACRO, EURUSD",https://www.thetrading.tools/economic-calendar
+2026-12-30T00:00:00+00:00,US EIA weekly petroleum inventory report,US,medium,LIGHTCMDUSD,https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/

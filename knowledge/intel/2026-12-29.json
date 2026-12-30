@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-29",
+ "made_at": "2026-12-30T02:59:35+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "US equities fell for a second session on Dec 29, with large-cap tech, semiconductors and Alphabet the main drags. Alphabet filed a Form 8-K about a cyber intrusion at Google, and cybersecurity stocks rose on the news. Energy was the only S&P 500 sector higher, as Brent rose about 1% to roughly $91 on Strait of Hormuz attacks. Several other Dec 29 reports (index closes, gold, BTC, Cuba strikes) were left out because no exact publication time could be verified. December central-bank decisions are outside the 72-hour window.",
+ "calendar": [
+  {
+   "when": "2026-12-30T00:00:00+00:00",
+   "event": "US EIA weekly petroleum inventory report",
+   "region": "US",
+   "importance": "medium",
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "source": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+  }
+ ],
+ "items": [
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "Stock Market Today: Dec 29 - S&P 500 slips as Alphabet and semiconductors fall; year's last Treasury auction one of its worst",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777",
+   "published_at": "2026-12-29T11:00:00+00:00",
+   "tone": -0.3,
+   "relevance": "high",
+   "note": "Broad decline (about 70% of S&P 500 stocks down at midday); a weak Treasury auction adds pressure from interest rates."
+  },
+  {
+   "symbols": [
+    "GOOGLUSUSD"
+   ],
+   "headline": "Alphabet files 8-K on cyber intrusion at Google; tech stocks drag market lower",
+   "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "published_at": "2026-12-29T12:03:46+00:00",
+   "tone": -0.3,
+   "relevance": "high",
+   "note": "Company-specific security incident disclosed in a filing; Alphabet named among the main decliners."
+  },
+  {
+   "symbols": [
+    "AMZNUSUSD"
+   ],
+   "headline": "Amazon leads the hyperscalers in 2026 as Oracle heads for its worst year since 2001",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777",
+   "published_at": "2026-12-29T15:25:00+00:00",
+   "tone": 0.1,
+   "relevance": "low",
+   "note": "Year-to-date performance comparison; not a new catalyst."
+  },
+  {
+   "symbols": [
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Oil Prices Today, December 29, 2026: Brent rises 1% to $91.1 on Hormuz attacks",
+   "source": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks",
+   "published_at": "2026-12-29T03:54:00+00:00",
+   "tone": 0.3,
+   "relevance": "high",
+   "note": "Supply-disruption risk in the Strait of Hormuz; an earlier rise on the US strikes on Cuba faded."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "LIGHTCMDUSD"
+   ],
+   "headline": "TheStreet live blog update: energy is the only S&P 500 sector higher",
+   "source": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777",
+   "published_at": "2026-12-29T18:00:00+00:00",
+   "tone": -0.1,
+   "relevance": "medium",
+   "note": "Shows the defensive/energy rotation during the session."
+  }
+ ],
+ "views": {
+  "USA500IDXUSD": {
+   "tone": -0.2,
+   "event_risk": "normal",
+   "reason": "Second straight down day; weak Treasury auction and tech weakness."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.3,
+   "event_risk": "normal",
+   "reason": "Semiconductors and mega-cap tech led the declines."
+  },
+  "GOOGLUSUSD": {
+   "tone": -0.3,
+   "event_risk": "high",
+   "reason": "8-K filing on a cyber intrusion at Google."
+  },
+  "NVDAUSUSD": {
+   "tone": -0.1,
+   "event_risk": "normal",
+   "reason": "Semiconductors fell as a group; no verified NVIDIA-specific item."
+  },
+  "LIGHTCMDUSD": {
+   "tone": 0.3,
+   "event_risk": "high",
+   "reason": "Hormuz attacks; EIA inventory report due Dec 30."
+  },
+  "AMZNUSUSD": {
+   "tone": 0.0,
+   "event_risk": "normal",
+   "reason": "Only a year-to-date performance item."
+  }
+ }
+}

@@ -1,9 +1,7 @@
 symbol,name,tone,event_risk,reason
-USA500IDXUSD,S&P 500 index,-0.1,normal,Slight dip on Cuba strike and chip-curb news; thin holiday trading; FOMC minutes Dec 30.
-USATECHIDXUSD,Nasdaq 100 index,-0.2,normal,Chip export-control bill weighing on semiconductors.
-NVDAUSUSD,NVIDIA,-0.3,normal,China-focused chip control bill to become law.
-EURUSD,Euro / US dollar,-0.1,high,Dollar rose 0.27% on risk caution; FOMC minutes may refresh January hike pricing.
-USDJPY,US dollar / Japanese yen,0.1,high,Dollar firmer; FOMC minutes Dec 30.
-XAUUSD,Gold,-0.2,high,Fell 1.18% on Dec 28 with dollar strength; about 34% below its January record.
-BTCUSD,Bitcoin,-0.2,normal,About 3.5% daily decline; downtrend over the year.
-LIGHTCMDUSD,WTI crude oil,-0.15,normal,Down 1.43% on Dec 28; no fresh OPEC or inventory catalyst found.
+USA500IDXUSD,S&P 500 index,-0.2,normal,Second straight down day; weak Treasury auction and tech weakness.
+USATECHIDXUSD,Nasdaq 100 index,-0.3,normal,Semiconductors and mega-cap tech led the declines.
+GOOGLUSUSD,Alphabet (Google),-0.3,high,8-K filing on a cyber intrusion at Google.
+NVDAUSUSD,NVIDIA,-0.1,normal,Semiconductors fell as a group; no verified NVIDIA-specific item.
+LIGHTCMDUSD,WTI crude oil,0.3,high,Hormuz attacks; EIA inventory report due Dec 30.
+AMZNUSUSD,Amazon,0.0,normal,Only a year-to-date performance item.

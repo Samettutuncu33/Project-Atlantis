@@ -1,2 +1,5 @@
 when,event,region,importance,symbols,source
-2026-12-30T00:00:00+00:00,US EIA weekly petroleum inventory report,US,medium,LIGHTCMDUSD,https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/
+2027-01-01T00:00:00+00:00,New Year's Day holiday - no US/Canada releases,US,low,MACRO,https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html
+2027-01-04T14:15:00+00:00,US Industrial Production & Capacity Utilization (Dec),US,medium,"USA500IDXUSD, EURUSD, USDJPY",https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html
+2027-01-04T15:00:00+00:00,US Construction Spending (Nov) and Business Inventories (Nov),US,low,MACRO,https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html
+2027-01-04T00:00:00+00:00,Canada Housing Starts (Dec),CA,low,USDCAD,https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html

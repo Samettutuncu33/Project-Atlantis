@@ -1,7 +1,22 @@
 symbol,name,tone,event_risk,reason
-USA500IDXUSD,S&P 500 index,-0.2,normal,Second straight down day; weak Treasury auction and tech weakness.
-USATECHIDXUSD,Nasdaq 100 index,-0.3,normal,Semiconductors and mega-cap tech led the declines.
-GOOGLUSUSD,Alphabet (Google),-0.3,high,8-K filing on a cyber intrusion at Google.
-NVDAUSUSD,NVIDIA,-0.1,normal,Semiconductors fell as a group; no verified NVIDIA-specific item.
-LIGHTCMDUSD,WTI crude oil,0.3,high,Hormuz attacks; EIA inventory report due Dec 30.
-AMZNUSUSD,Amazon,0.0,normal,Only a year-to-date performance item.
+EURUSD,Euro / US dollar,-0.2,normal,Hawkish Fed minutes; dollar index firmed to about 106.99.
+GBPUSD,British pound / US dollar,-0.2,normal,Broad dollar firmness after Fed minutes.
+USDJPY,US dollar / Japanese yen,-0.1,normal,Yen was the only major to gain on the dollar Dec 30.
+AUDUSD,Australian dollar / US dollar,-0.2,normal,"Dollar firm, risk-off in equities."
+USDCHF,US dollar / Swiss franc,0.1,normal,Dollar firm after hawkish minutes.
+USDCAD,US dollar / Canadian dollar,0.1,normal,Dollar firm and oil weaker.
+BTCUSD,Bitcoin,0.0,normal,Holding around $48-49k despite the hawkish Fed.
+ETHUSD,Ethereum,0.0,normal,No dated Ether news found.
+AAPLUSUSD,Apple,0.0,normal,No dated company news found; broad tech weakness.
+MSFTUSUSD,Microsoft,0.0,normal,No dated company news found.
+NVDAUSUSD,NVIDIA,0.0,normal,No dated company news found; general AI-trade doubts cited in market recaps.
+AMZNUSUSD,Amazon,0.0,normal,No dated company news found.
+GOOGLUSUSD,Alphabet (Google),0.0,normal,No dated company news found.
+USA500IDXUSD,S&P 500 index,-0.3,normal,Third straight decline; Fed minutes point to more hikes in 2027.
+USATECHIDXUSD,Nasdaq 100 index,-0.3,normal,Hawkish Fed and AI-trade doubts.
+DEUIDXEUR,DAX 40 index (Germany),0.0,normal,No dated news found.
+GBRIDXGBP,FTSE 100 index (UK),0.0,normal,No dated news found.
+JPNIDXJPY,Nikkei 225 index (Japan),0.0,normal,No dated news found; yen strength a possible headwind.
+LIGHTCMDUSD,WTI crude oil,-0.2,normal,"WTI slid on a crude build Dec 30 (undated sources, not listed as items)."
+XAUUSD,Gold,0.1,normal,Up about 1.3% late Dec 30 but down over the month.
+MACRO,MACRO,-0.2,normal,Hawkish Fed; thin holiday calendar until Jan 4 data.

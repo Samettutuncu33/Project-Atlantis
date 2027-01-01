@@ -1,6 +1,6 @@
 # Atlantis status (SIMULATION ONLY)
 
-Last run: 2027-01-01T17:32:37+00:00 · last bar: 2026-12-31 · mode: **RUNNING** · Claude API spend this month: **$0.34**
+Last run: 2027-01-01T22:53:18+00:00 · last bar: 2026-12-31 · mode: **RUNNING** · Claude API spend this month: **$0.35**
 
 | Account | Strategy | Equity $ | Return % | Fills | Open positions | Max drawdown % |
 |---|---|---|---|---|---|---|

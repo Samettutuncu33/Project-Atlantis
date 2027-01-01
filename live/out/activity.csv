@@ -1,33 +1,33 @@
 at,agent,level,msg
-2027-01-01T01:50:57+00:00,learning,info,"Account E: 49,143 predictions scored so far, recent hit rate 47%"
-2027-01-01T01:50:57+00:00,learning,info,"Account F: 89,743 predictions scored so far, recent hit rate 47%"
-2027-01-01T01:50:57+00:00,learning,info,"Account G: 1,319 predictions scored so far, recent hit rate 47%"
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2027-01-01T01:50:57+00:00,checks,error,prediction_ledger_append_only:F: earlier predictions changed: record 25543 of 26219 (resolution 2026-12-24T15:00:00+00:00:USA500IDXUSD) brier_final: 0.24275329000000004 -> 0.25734314410000003; stored ledger kept
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
-2027-01-01T01:50:57+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-2027-01-01T01:50:57+00:00,checks,error,Run finished: 78 of 103 checks passed
+2027-01-01T08:58:31+00:00,learning,info,"Account E: 49,143 predictions scored so far, recent hit rate 47%"
+2027-01-01T08:58:31+00:00,learning,info,"Account F: 89,743 predictions scored so far, recent hit rate 47%"
+2027-01-01T08:58:31+00:00,learning,info,"Account G: 1,319 predictions scored so far, recent hit rate 47%"
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2027-01-01T08:58:31+00:00,checks,error,prediction_ledger_append_only:F: earlier predictions changed: record 25543 of 26219 (resolution 2026-12-24T15:00:00+00:00:USA500IDXUSD) brier_final: 0.24275329000000004 -> 0.25734314410000003; stored ledger kept
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: USDCHF 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
+2027-01-01T08:58:31+00:00,checks,error,data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+2027-01-01T08:58:31+00:00,checks,error,Run finished: 78 of 103 checks passed
 2027-01-01T01:50:56+00:00,analyst,info,"AI analyst (hourly, account F): 13 predictions for hour 2026-12-31T21 · track record: 1002 predictions scored, hit rate 49%"
 2027-01-01T01:47:18+00:00,analyst,info,"AI analyst (daily, account E): 20 predictions for bar 2026-12-31 · track record: 524 predictions scored, hit rate 53%"
 2027-01-01T01:42:03+00:00,news,info,"News brief for 2026-12-31: 2 dated, sourced items kept of 2"

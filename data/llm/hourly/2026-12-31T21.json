@@ -1,0 +1,19 @@
+{
+ "made_at": "2027-01-01T01:50:56+00:00",
+ "analyst": "claude-api:claude-opus-5-5",
+ "probs": {
+  "EURUSD": 0.51,
+  "GBPUSD": 0.5,
+  "USDJPY": 0.47,
+  "AUDUSD": 0.49,
+  "USDCHF": 0.48,
+  "USDCAD": 0.48,
+  "USA500IDXUSD": 0.46,
+  "USATECHIDXUSD": 0.46,
+  "DEUIDXEUR": 0.46,
+  "GBRIDXGBP": 0.46,
+  "JPNIDXJPY": 0.46,
+  "LIGHTCMDUSD": 0.47,
+  "XAUUSD": 0.47
+ }
+}

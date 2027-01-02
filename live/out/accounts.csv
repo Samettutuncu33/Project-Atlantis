@@ -3,6 +3,6 @@ A,Trend 12m · conservative,tsmom_12m,conservative,200.0,200.0,0.0,200.0,0.0,0.0
 B,Trend 12m · min ticket,tsmom_12m,min_ticket,200.0,264.93,32.46,116.81,148.12,-72.64,6.0,4.5528,0.0,0.24,6,0,4,-21.54,False
 C,Breakout 55/20 · conservative,donchian_55_20,conservative,200.0,200.0,0.0,200.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0.0,False
 D,Breakout 55/20 · min ticket,donchian_55_20,min_ticket,200.0,363.61,81.81,185.46,178.15,-4.6,6.0,3.9298,0.0115,0.12,6,0,4,-8.7,False
-E,"Atlantis Adaptive · multi-asset, self-learning",adaptive,"half Kelly, edge > cost",200.0,194.99,-2.51,199.5,-4.51,0.0,0.0,0.5034,0.0,0.06,4,0,2,-10.33,False
+E,"Atlantis Adaptive · multi-asset, self-learning",adaptive,"half Kelly, edge > cost",200.0,194.97,-2.51,199.48,-4.51,0.0,0.0,0.5157,0.0,0.06,4,0,2,-10.33,False
 F,"Atlantis Intraday · hourly, news + daily/weekly context",intraday,"half Kelly, edge > cost",200.0,201.64,0.82,201.64,0.0,2.1,0.0,0.3505,0.102,0.64,57,0,0,-7.8,False
 G,"Atlantis AI team · research agents decide, Atlantis approves",team,"half Kelly, edge > cost",200.0,193.62,-3.19,193.62,0.0,-6.38,0.0,0.0,0.0,0.1,4,0,0,-4.62,False

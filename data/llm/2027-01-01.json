@@ -1,0 +1,8 @@
+{
+ "made_at": "2027-01-02T03:42:28+00:00",
+ "analyst": "claude-api:claude-opus-5-5",
+ "probs": {
+  "BTCUSD": 0.48,
+  "ETHUSD": 0.49
+ }
+}

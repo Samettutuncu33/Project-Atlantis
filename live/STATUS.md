@@ -1,6 +1,6 @@
 # Atlantis status (SIMULATION ONLY)
 
-Last run: 2027-01-01T22:53:18+00:00 · last bar: 2026-12-31 · mode: **RUNNING** · Claude API spend this month: **$0.35**
+Last run: 2027-01-02T03:42:29+00:00 · last bar: 2026-12-31 · mode: **RUNNING** · Claude API spend this month: **$0.65**
 
 | Account | Strategy | Equity $ | Return % | Fills | Open positions | Max drawdown % |
 |---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Last run: 2027-01-01T22:53:18+00:00 · last bar: 2026-12-31 · mode: **RUNNING**
 | B | Trend 12m · min ticket | 264.93 | +32.46 | 6 | 4 | -21.5 |
 | C | Breakout 55/20 · conservative | 200.00 | +0.00 | 0 | 0 | 0.0 |
 | D | Breakout 55/20 · min ticket | 363.61 | +81.81 | 6 | 4 | -8.7 |
-| E | Atlantis Adaptive · multi-asset, self-learning | 194.99 | -2.51 | 4 | 2 | -10.3 |
+| E | Atlantis Adaptive · multi-asset, self-learning | 194.97 | -2.51 | 4 | 2 | -10.3 |
 | F | Atlantis Intraday · hourly, news + daily/weekly context | 201.64 | +0.82 | 57 | 0 | -7.8 |
 | G | Atlantis AI team · research agents decide, Atlantis approves | 193.62 | -3.19 | 4 | 0 | -4.6 |
 
@@ -54,6 +54,7 @@ Last run: 2027-01-01T22:53:18+00:00 · last bar: 2026-12-31 · mode: **RUNNING**
 - **WARN** data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
 - **WARN** data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
+- **CRITICAL** prediction_ledger_append_only:E: earlier predictions changed: record 91464 of 98386 (resolution 2026-04-24T00:00:00+00:00:DEUIDXEUR) fwd_log_return: 0.002071013545986891 -> 0.001914931206220094; stored ledger kept
 - **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median
@@ -61,7 +62,7 @@ Last run: 2027-01-01T22:53:18+00:00 · last bar: 2026-12-31 · mode: **RUNNING**
 - **WARN** data:spread_outlier: USDCAD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: NVDAUSUSD 2026-11-27 close spread > 10x trailing same-weekday median
 - **WARN** data:return_outlier: NVDAUSUSD 2026-11-23 |log return| > 8 robust sigma
-- **CRITICAL** prediction_ledger_append_only:F: earlier predictions changed: record 25543 of 26219 (resolution 2026-12-24T15:00:00+00:00:USA500IDXUSD) brier_final: 0.24275329000000004 -> 0.25734314410000003; stored ledger kept
+- **CRITICAL** prediction_ledger_append_only:F: earlier predictions changed: record 1 of 26219 (resolution 2026-11-06T20:00:00+00:00:AAPLUSUSD) brier_final: 0.23841735840000006 -> 0.23845642239999998; stored ledger kept
 - **WARN** data:spread_outlier: EURUSD 2026-12-24 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: EURUSD 2026-12-25 close spread > 10x trailing same-weekday median
 - **WARN** data:spread_outlier: GBPUSD 2026-12-24 close spread > 10x trailing same-weekday median

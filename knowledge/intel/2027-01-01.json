@@ -1,0 +1,63 @@
+{
+ "date": "2027-01-01",
+ "made_at": "2027-01-02T03:42:22+00:00",
+ "agent": "atlantis-news-analyst (api)",
+ "summary": "Coverage is limited because the search budget ran out after two of six searches returned results. Brent rose 7.1% to $90.33 and WTI 5.9% to $80.87 on 1 Jan 2027. An Iranian state-aligned outlet (Mehr) attributes the move to US strikes on Iran and an Iranian closure of the Strait of Hormuz; no independent confirmation was found in the results. US equities ended 2026 with a fourth straight loss, with chip stocks lagging and Treasury yields elevated, and US markets were closed on 1 Jan. No sourced data was found for FX or central banks, the megacaps, crypto, gold, non-US indices, or the week-ahead calendar. Published_at values at 00:00Z are accurate to the day only.",
+ "calendar": [],
+ "items": [
+  {
+   "symbols": [
+    "LIGHTCMDUSD",
+    "MACRO"
+   ],
+   "headline": "Oil prices rise 7% on the first day of 2027",
+   "source": "https://en.mehrnews.com/news/250515/Oil-prices-rise-7-on-the-first-day-of-2027",
+   "published_at": "2027-01-01T00:00:00+00:00",
+   "tone": 0.5,
+   "relevance": "high",
+   "note": "Brent +7.1% to $90.33 and WTI +5.9% to $80.87. Source is Iranian state-aligned and attributes the move to US strikes and a Hormuz closure, which is not independently confirmed here. Time is accurate to the day only."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD",
+    "LIGHTCMDUSD"
+   ],
+   "headline": "Stocks closed 2026 with a fourth straight loss as oil jumped on possible Iran strikes",
+   "source": "https://themorningsignal.substack.com/p/friday-january-1",
+   "published_at": "2027-01-01T00:00:00+00:00",
+   "tone": -0.3,
+   "relevance": "medium",
+   "note": "Newsletter source. Reports chip shares dragging and Treasury yields elevated at year-end. Time is accurate to the day only."
+  },
+  {
+   "symbols": [
+    "USA500IDXUSD",
+    "USATECHIDXUSD"
+   ],
+   "headline": "U.S. markets are closed Jan. 1, but these exchanges are open",
+   "source": "https://finance.yahoo.com/markets/world-indices/articles/u-markets-closed-jan-1-110416560.html",
+   "published_at": "2027-01-01T11:04:00+00:00",
+   "tone": 0.0,
+   "relevance": "low",
+   "note": "US stock and bond markets were closed for the holiday, so the oil move has not yet been priced in by US cash equities."
+  }
+ ],
+ "views": {
+  "LIGHTCMDUSD": {
+   "tone": 0.4,
+   "event_risk": "high",
+   "reason": "Sharp 1 Jan rally tied to Iran/Hormuz reports, which are single-source and unconfirmed. OPEC+ can act before its 6 June meeting."
+  },
+  "USA500IDXUSD": {
+   "tone": -0.2,
+   "event_risk": "high",
+   "reason": "Four straight losses into year-end, plus an oil shock and geopolitical risk heading into the first session of 2027."
+  },
+  "USATECHIDXUSD": {
+   "tone": -0.2,
+   "event_risk": "high",
+   "reason": "Chip shares led the year-end weakness and yields remain elevated."
+  }
+ }
+}

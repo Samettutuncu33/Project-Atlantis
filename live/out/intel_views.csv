@@ -1,5 +1,4 @@
 symbol,name,tone,event_risk,reason
-USA500IDXUSD,S&P 500 index,-0.2,normal,Fell on Dec 30; the Fed minutes raised worries about rate hikes.
-USATECHIDXUSD,Nasdaq 100 index,-0.2,normal,The Nasdaq fell; technology stocks are sensitive to higher rate expectations.
-XAUUSD,Gold,0.1,normal,"Up about $29 on Dec 31, but about $760 lower than a year ago."
-MACRO,MACRO,-0.1,normal,"The December Fed minutes were read as hawkish. The calendar is missing, so the count of upcoming events is incomplete."
+LIGHTCMDUSD,WTI crude oil,0.4,high,"Sharp 1 Jan rally tied to Iran/Hormuz reports, which are single-source and unconfirmed. OPEC+ can act before its 6 June meeting."
+USA500IDXUSD,S&P 500 index,-0.2,high,"Four straight losses into year-end, plus an oil shock and geopolitical risk heading into the first session of 2027."
+USATECHIDXUSD,Nasdaq 100 index,-0.2,high,Chip shares led the year-end weakness and yields remain elevated.
